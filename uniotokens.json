@@ -1,9 +1,3117 @@
 {
-  "global": {},
+  "global": {
+    "Elevação 1": {
+      "value": {
+        "color": "#2d2d2f1a",
+        "type": "dropShadow",
+        "x": 0,
+        "y": 4,
+        "blur": 8,
+        "spread": 0
+      },
+      "type": "boxShadow"
+    },
+    "Elevação 2": {
+      "value": {
+        "color": "#2d2d2f33",
+        "type": "dropShadow",
+        "x": 0,
+        "y": 8,
+        "blur": 24,
+        "spread": 0
+      },
+      "type": "boxShadow"
+    },
+    "Elevação 3": {
+      "value": {
+        "color": "#2d2d2f33",
+        "type": "dropShadow",
+        "x": 0,
+        "y": 16,
+        "blur": 32,
+        "spread": 0
+      },
+      "type": "boxShadow"
+    },
+    "Elevação 4": {
+      "value": {
+        "color": "#2d2d2f66",
+        "type": "dropShadow",
+        "x": 0,
+        "y": 0,
+        "blur": 48,
+        "spread": 0
+      },
+      "type": "boxShadow"
+    },
+    "fontFamilies": {
+      "roboto": {
+        "value": "Roboto",
+        "type": "fontFamilies"
+      },
+      "inter": {
+        "value": "Inter",
+        "type": "fontFamilies"
+      }
+    },
+    "lineHeights": {
+      "0": {
+        "value": "120%",
+        "type": "lineHeights"
+      },
+      "1": {
+        "value": "120%",
+        "type": "lineHeights"
+      },
+      "2": {
+        "value": "120%",
+        "type": "lineHeights"
+      },
+      "3": {
+        "value": "120%",
+        "type": "lineHeights"
+      },
+      "4": {
+        "value": "120%",
+        "type": "lineHeights"
+      },
+      "5": {
+        "value": "150%",
+        "type": "lineHeights"
+      },
+      "6": {
+        "value": "150%",
+        "type": "lineHeights"
+      },
+      "7": {
+        "value": "170%",
+        "type": "lineHeights"
+      },
+      "8": {
+        "value": "150%",
+        "type": "lineHeights"
+      },
+      "9": {
+        "value": "150%",
+        "type": "lineHeights"
+      },
+      "10": {
+        "value": "140%",
+        "type": "lineHeights"
+      },
+      "11": {
+        "value": "100%",
+        "type": "lineHeights"
+      },
+      "12": {
+        "value": "100%",
+        "type": "lineHeights"
+      },
+      "13": {
+        "value": "100%",
+        "type": "lineHeights"
+      },
+      "14": {
+        "value": "120%",
+        "type": "lineHeights"
+      },
+      "15": {
+        "value": "100%",
+        "type": "lineHeights"
+      },
+      "16": {
+        "value": "120%",
+        "type": "lineHeights"
+      },
+      "17": {
+        "value": "100%",
+        "type": "lineHeights"
+      },
+      "18": {
+        "value": "100%",
+        "type": "lineHeights"
+      },
+      "19": {
+        "value": "100%",
+        "type": "lineHeights"
+      }
+    },
+    "fontWeights": {
+      "roboto-0": {
+        "value": "Bold",
+        "type": "fontWeights"
+      },
+      "roboto-1": {
+        "value": "SemiBold",
+        "type": "fontWeights"
+      },
+      "roboto-2": {
+        "value": "Medium",
+        "type": "fontWeights"
+      },
+      "roboto-3": {
+        "value": "Regular",
+        "type": "fontWeights"
+      },
+      "inter-4": {
+        "value": "Medium",
+        "type": "fontWeights"
+      }
+    },
+    "fontSize": {
+      "0": {
+        "value": "24",
+        "type": "fontSizes"
+      },
+      "1": {
+        "value": "20",
+        "type": "fontSizes"
+      },
+      "2": {
+        "value": "18",
+        "type": "fontSizes"
+      },
+      "3": {
+        "value": "16",
+        "type": "fontSizes"
+      },
+      "4": {
+        "value": "14",
+        "type": "fontSizes"
+      },
+      "5": {
+        "value": "14",
+        "type": "fontSizes"
+      },
+      "6": {
+        "value": "14",
+        "type": "fontSizes"
+      },
+      "7": {
+        "value": "12",
+        "type": "fontSizes"
+      },
+      "8": {
+        "value": "16",
+        "type": "fontSizes"
+      },
+      "9": {
+        "value": "16",
+        "type": "fontSizes"
+      },
+      "10": {
+        "value": "14",
+        "type": "fontSizes"
+      },
+      "11": {
+        "value": "14",
+        "type": "fontSizes"
+      },
+      "12": {
+        "value": "14",
+        "type": "fontSizes"
+      },
+      "13": {
+        "value": "12",
+        "type": "fontSizes"
+      },
+      "14": {
+        "value": "12",
+        "type": "fontSizes"
+      },
+      "15": {
+        "value": "10",
+        "type": "fontSizes"
+      },
+      "16": {
+        "value": "12",
+        "type": "fontSizes"
+      },
+      "17": {
+        "value": "40",
+        "type": "fontSizes"
+      },
+      "18": {
+        "value": "24",
+        "type": "fontSizes"
+      },
+      "19": {
+        "value": "18",
+        "type": "fontSizes"
+      }
+    },
+    "letterSpacing": {
+      "0": {
+        "value": "0%",
+        "type": "letterSpacing"
+      },
+      "1": {
+        "value": "0%",
+        "type": "letterSpacing"
+      },
+      "2": {
+        "value": "0%",
+        "type": "letterSpacing"
+      },
+      "3": {
+        "value": "0%",
+        "type": "letterSpacing"
+      },
+      "4": {
+        "value": "0%",
+        "type": "letterSpacing"
+      },
+      "5": {
+        "value": "0%",
+        "type": "letterSpacing"
+      },
+      "6": {
+        "value": "0%",
+        "type": "letterSpacing"
+      },
+      "7": {
+        "value": "0%",
+        "type": "letterSpacing"
+      },
+      "8": {
+        "value": "0%",
+        "type": "letterSpacing"
+      },
+      "9": {
+        "value": "0%",
+        "type": "letterSpacing"
+      },
+      "10": {
+        "value": "0%",
+        "type": "letterSpacing"
+      },
+      "11": {
+        "value": "0%",
+        "type": "letterSpacing"
+      },
+      "12": {
+        "value": "0%",
+        "type": "letterSpacing"
+      },
+      "13": {
+        "value": "0%",
+        "type": "letterSpacing"
+      },
+      "14": {
+        "value": "0%",
+        "type": "letterSpacing"
+      },
+      "15": {
+        "value": "0%",
+        "type": "letterSpacing"
+      },
+      "16": {
+        "value": "0%",
+        "type": "letterSpacing"
+      },
+      "17": {
+        "value": "0%",
+        "type": "letterSpacing"
+      },
+      "18": {
+        "value": "0%",
+        "type": "letterSpacing"
+      },
+      "19": {
+        "value": "0%",
+        "type": "letterSpacing"
+      }
+    },
+    "paragraphSpacing": {
+      "0": {
+        "value": "0",
+        "type": "paragraphSpacing"
+      },
+      "1": {
+        "value": "0",
+        "type": "paragraphSpacing"
+      },
+      "2": {
+        "value": "0",
+        "type": "paragraphSpacing"
+      },
+      "3": {
+        "value": "0",
+        "type": "paragraphSpacing"
+      },
+      "4": {
+        "value": "0",
+        "type": "paragraphSpacing"
+      },
+      "5": {
+        "value": "0",
+        "type": "paragraphSpacing"
+      },
+      "6": {
+        "value": "0",
+        "type": "paragraphSpacing"
+      },
+      "7": {
+        "value": "0",
+        "type": "paragraphSpacing"
+      },
+      "8": {
+        "value": "0",
+        "type": "paragraphSpacing"
+      },
+      "9": {
+        "value": "0",
+        "type": "paragraphSpacing"
+      },
+      "10": {
+        "value": "0",
+        "type": "paragraphSpacing"
+      },
+      "11": {
+        "value": "0",
+        "type": "paragraphSpacing"
+      },
+      "12": {
+        "value": "0",
+        "type": "paragraphSpacing"
+      },
+      "13": {
+        "value": "0",
+        "type": "paragraphSpacing"
+      },
+      "14": {
+        "value": "0",
+        "type": "paragraphSpacing"
+      },
+      "15": {
+        "value": "0",
+        "type": "paragraphSpacing"
+      },
+      "16": {
+        "value": "0",
+        "type": "paragraphSpacing"
+      },
+      "17": {
+        "value": "0",
+        "type": "paragraphSpacing"
+      },
+      "18": {
+        "value": "0",
+        "type": "paragraphSpacing"
+      },
+      "19": {
+        "value": "0",
+        "type": "paragraphSpacing"
+      }
+    },
+    "Título": {
+      "H1": {
+        "value": {
+          "fontFamily": "{undefined}",
+          "fontWeight": "{undefined}",
+          "lineHeight": "{lineHeights.0}",
+          "fontSize": "{undefined}",
+          "letterSpacing": "{letterSpacing.0}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "type": "typography",
+        "description": "O H1 é o título mais importante da página. Ele deve ser usado apenas uma vez por página e representa o conteúdo principal.\n\nCaso de uso: O nome da página em um site ou aplicativo. Ex: \"Dashboard de Vendas\", \"Configurações da Conta\"."
+      },
+      "H2": {
+        "value": {
+          "fontFamily": "{undefined}",
+          "fontWeight": "{undefined}",
+          "lineHeight": "{lineHeights.0}",
+          "fontSize": "{undefined}",
+          "letterSpacing": "{letterSpacing.0}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "type": "typography",
+        "description": "O H2 é usado para dividir o conteúdo da página em seções principais. Ele cria uma hierarquia clara e ajuda o usuário a escanear rapidamente o conteúdo.\n\nCaso de uso: Os títulos de seções em um artigo de blog ou as diferentes partes de uma página de produto. Ex: \"Estatísticas de Vendas\", \"Últimas Transações\"."
+      },
+      "H3": {
+        "value": {
+          "fontFamily": "{undefined}",
+          "fontWeight": "{fontWeights.roboto-2}",
+          "lineHeight": "{lineHeights.0}",
+          "fontSize": "{undefined}",
+          "letterSpacing": "{letterSpacing.0}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "type": "typography",
+        "description": "O H3 é usado para subdividir as seções criadas pelos H2. Ele aprofunda a hierarquia e organiza o conteúdo em blocos menores e mais específicos.\n\nCaso de uso: Títulos de subsections dentro da \"Últimas Transações\", como \"Vendas online\" e \"Vendas na loja física\"."
+      },
+      "H4": {
+        "value": {
+          "fontFamily": "{undefined}",
+          "fontWeight": "{undefined}",
+          "lineHeight": "{lineHeights.0}",
+          "fontSize": "{undefined}",
+          "letterSpacing": "{letterSpacing.0}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "type": "typography",
+        "description": "O H4 e o H5 são usados para organizar o conteúdo em níveis mais detalhados e específicos. Eles são ideais para listas, cards ou áreas de conteúdo compacto que precisam de um cabeçalho, mas sem quebrar a hierarquia principal.\n\nCaso de uso: Os títulos de cards individuais em um painel ou os nomes de campos dentro de um formulário complexo."
+      },
+      "H5": {
+        "value": {
+          "fontFamily": "{undefined}",
+          "fontWeight": "{fontWeights.roboto-2}",
+          "lineHeight": "{lineHeights.0}",
+          "fontSize": "{undefined}",
+          "letterSpacing": "{letterSpacing.0}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "type": "typography",
+        "description": "O H4 e o H5 são usados para organizar o conteúdo em níveis mais detalhados e específicos. Eles são ideais para listas, cards ou áreas de conteúdo compacto que precisam de um cabeçalho, mas sem quebrar a hierarquia principal.\n\nCaso de uso: Os títulos de cards individuais em um painel ou os nomes de campos dentro de um formulário complexo."
+      }
+    },
+    "Corpo do texto": {
+      "Padrão": {
+        "value": {
+          "fontFamily": "{undefined}",
+          "fontWeight": "{fontWeights.roboto-3}",
+          "lineHeight": "{lineHeights.5}",
+          "fontSize": "{undefined}",
+          "letterSpacing": "{letterSpacing.0}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "type": "typography",
+        "description": "Este é o estilo principal para todos os parágrafos, descrições e a maior parte do conteúdo escrito. Sua tipografia é otimizada para legibilidade em longos blocos de texto.\n\nCaso de uso: Descrições de produtos, artigos de blog, textos de termos e condições, e qualquer parágrafo padrão."
+      },
+      "Destaque": {
+        "value": {
+          "fontFamily": "{undefined}",
+          "fontWeight": "{undefined}",
+          "lineHeight": "{lineHeights.5}",
+          "fontSize": "{undefined}",
+          "letterSpacing": "{letterSpacing.0}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "type": "typography",
+        "description": "Esta variação utiliza o mesmo tamanho e fonte do corpo do texto padrão, mas com um peso maior (como negrito). Ela é usada para chamar a atenção para palavras-chave, frases ou informações importantes dentro de um parágrafo.\n\nCaso de uso: Destacar um nome, uma data ou um valor monetário em um texto corrido."
+      },
+      "Pequeno": {
+        "value": {
+          "fontFamily": "{undefined}",
+          "fontWeight": "{undefined}",
+          "lineHeight": "{lineHeights.7}",
+          "fontSize": "{undefined}",
+          "letterSpacing": "{letterSpacing.0}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "type": "typography",
+        "description": "Uma variação do corpo do texto com uma fonte menor. É ideal para textos que precisam ser discretos e não competem com o conteúdo principal.\n\nCaso de uso: Textos legais, direitos autorais (copyrights), notas de rodapé ou qualquer texto de menor importância que precisa ser visualmente separado do corpo principal."
+      }
+    },
+    "Subtítulo": {
+      "Padrão": {
+        "value": {
+          "fontFamily": "{undefined}",
+          "fontWeight": "{undefined}",
+          "lineHeight": "{lineHeights.5}",
+          "fontSize": "{undefined}",
+          "letterSpacing": "{letterSpacing.0}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "type": "typography",
+        "description": "Esta é a versão mais comum de subtítulo. Ele é usado logo abaixo de um título de seção (H2 ou H3) para resumir ou dar mais detalhes sobre o conteúdo que será abordado.\n\nCaso de uso: Introdução a uma seção de \"Estatísticas de Vendas\", como \"Análise detalhada das vendas do último trimestre\"."
+      },
+      "Destaque": {
+        "value": {
+          "fontFamily": "{undefined}",
+          "fontWeight": "{undefined}",
+          "lineHeight": "{lineHeights.5}",
+          "fontSize": "{undefined}",
+          "letterSpacing": "{letterSpacing.0}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "type": "typography",
+        "description": "Esta variação pode ser usada para subtítulos que precisam de mais destaque, como uma citação ou um texto que introduz uma seção especial.\n\nCaso de uso: Usado para um subtítulo de um depoimento ou um ponto chave em um artigo"
+      },
+      "Suporte": {
+        "value": {
+          "fontFamily": "{undefined}",
+          "fontWeight": "{undefined}",
+          "lineHeight": "{lineHeights.10}",
+          "fontSize": "{undefined}",
+          "letterSpacing": "{letterSpacing.0}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "type": "typography",
+        "description": "Uma variação menor e com menos peso, usada para dar um contexto discreto a um título. É útil para adicionar uma informação secundária que não precisa de muito destaque.\n\nCaso de uso: Uma data de publicação em um artigo, como \"Publicado em 20 de outubro de 2024\"."
+      }
+    },
+    "Rótulo": {
+      "Campo": {
+        "value": {
+          "fontFamily": "{undefined}",
+          "fontWeight": "{undefined}",
+          "lineHeight": "{lineHeights.11}",
+          "fontSize": "{undefined}",
+          "letterSpacing": "{letterSpacing.0}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "type": "typography",
+        "description": "Este é o tipo mais comum e fundamental. Ele identifica um campo de formulário, como \"Nome completo\" ou \"Email\"."
+      },
+      "Secundário": {
+        "value": {
+          "fontFamily": "{undefined}",
+          "fontWeight": "{undefined}",
+          "lineHeight": "{lineHeights.11}",
+          "fontSize": "{undefined}",
+          "letterSpacing": "{letterSpacing.0}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "type": "typography",
+        "description": "Este é similar ao Rótulo de Campo, porém é uma variação para utilização em campos que não precisam de destaque, como em Abas não selecionadas."
+      },
+      "Status": {
+        "value": {
+          "fontFamily": "{undefined}",
+          "fontWeight": "{undefined}",
+          "lineHeight": "{lineHeights.11}",
+          "fontSize": "{undefined}",
+          "letterSpacing": "{letterSpacing.0}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "type": "typography",
+        "description": "Este tipo de rótulo serve para indicar um estado, status ou categoria de um item. Ele é frequentemente usado dentro de tags, badges ou chips."
+      },
+      "Suporte": {
+        "value": {
+          "fontFamily": "{undefined}",
+          "fontWeight": "{undefined}",
+          "lineHeight": "{lineHeights.0}",
+          "fontSize": "{undefined}",
+          "letterSpacing": "{letterSpacing.0}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "type": "typography",
+        "description": "Este tipo de rótulo é usado para dar uma breve descrição ou instrução adicional a um elemento de interface.\n\nCaso de uso: Textos de ajuda abaixo de um campo de formulário, como \"Use no mínimo 8 caracteres, incluindo letras e números\"."
+      },
+      "Pequeno": {
+        "value": {
+          "fontFamily": "{undefined}",
+          "fontWeight": "{undefined}",
+          "lineHeight": "{lineHeights.11}",
+          "fontSize": "{undefined}",
+          "letterSpacing": "{letterSpacing.0}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "type": "typography",
+        "description": "Uma variação do rótulo Status com uma fonte menor. É ideal para componentes menores, como variações P do Badge."
+      }
+    },
+    "Legenda": {
+      "Padrão": {
+        "value": {
+          "fontFamily": "{undefined}",
+          "fontWeight": "{undefined}",
+          "lineHeight": "{lineHeights.0}",
+          "fontSize": "{undefined}",
+          "letterSpacing": "{letterSpacing.0}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "type": "typography",
+        "description": "Uma legenda é um tipo de texto secundário, com a função de dar contexto a um elemento visual ou fornecer informações de apoio em um espaço limitado. \n\nCaso de uso: Descrição de uma imagem, como \"Vista geral do painel de controle\", uma nota de rodapé no final de uma página ou um texto que indica a data de publicação de um artigo."
+      }
+    },
+    "Texto de dados": {
+      "Primário": {
+        "value": {
+          "fontFamily": "{undefined}",
+          "fontWeight": "{undefined}",
+          "lineHeight": "{lineHeights.11}",
+          "fontSize": "{undefined}",
+          "letterSpacing": "{letterSpacing.0}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "type": "typography",
+        "description": "Esta é a versão principal para apresentar dados em destaque. Ele é o mais proeminente e é usado quando a informação precisa ser o foco principal da atenção do usuário.\n\nCaso de uso: O número 176 em um card de métricas."
+      },
+      "Secundário": {
+        "value": {
+          "fontFamily": "{undefined}",
+          "fontWeight": "{undefined}",
+          "lineHeight": "{lineHeights.11}",
+          "fontSize": "{undefined}",
+          "letterSpacing": "{letterSpacing.0}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "type": "typography",
+        "description": "Uma variação menor e com um peso de fonte mais leve que o padrão. É usada quando os dados precisam ser visíveis, mas não tão dominantes quanto os dados primários.\n\nCaso de uso: Um valor secundário em um gráfico de barras, como a variação percentual ao lado de um valor principal."
+      },
+      "Suporte": {
+        "value": {
+          "fontFamily": "{fontFamilies.inter}",
+          "fontWeight": "{undefined}",
+          "lineHeight": "{lineHeights.11}",
+          "fontSize": "{undefined}",
+          "letterSpacing": "{letterSpacing.0}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "type": "typography",
+        "description": "Uma variação ainda menor, com um peso de fonte leve, usada para dar contexto a outros dados. Geralmente, é usada para descrever a unidade ou o tipo de dado.\n\nCaso de uso: O texto \"milhões\" ao lado de um número como 10 (ficando 10 milhões), ou o símbolo de porcentagem (%) em um gráfico de pizza."
+      }
+    },
+    "textCase": {
+      "none": {
+        "value": "none",
+        "type": "textCase"
+      }
+    },
+    "textDecoration": {
+      "none": {
+        "value": "none",
+        "type": "textDecoration"
+      }
+    },
+    "paragraphIndent": {
+      "0": {
+        "value": "0px",
+        "type": "dimension"
+      }
+    }
+  },
+  "Cores primitivas/Default": {
+    "Cinza": {
+      "Cinza 50": {
+        "value": "#fefefe",
+        "type": "color"
+      },
+      "Cinza 100": {
+        "value": "#f2f2f2",
+        "type": "color"
+      },
+      "Cinza 200": {
+        "value": "#ebebeb",
+        "type": "color"
+      },
+      "Cinza 300": {
+        "value": "#b6b6b7",
+        "type": "color"
+      },
+      "Cinza 400": {
+        "value": "#949495",
+        "type": "color"
+      },
+      "Cinza 500": {
+        "value": "#717172",
+        "type": "color"
+      },
+      "Cinza 600": {
+        "value": "#49494b",
+        "type": "color"
+      },
+      "Cinza 700": {
+        "value": "#2d2d2f",
+        "type": "color"
+      },
+      "Cinza Alpha 10": {
+        "value": "#2d2d2f1a",
+        "type": "color"
+      },
+      "Cinza Alpha 20": {
+        "value": "#2d2d2f33",
+        "type": "color"
+      },
+      "Cinza Alpha 40": {
+        "value": "#2d2d2f66",
+        "type": "color"
+      },
+      "Cinza  Alpha 64": {
+        "value": "#2d2d2fa3",
+        "type": "color"
+      }
+    },
+    "Azul": {
+      "Azul 100": {
+        "value": "#f2f7ff",
+        "type": "color"
+      },
+      "Azul 300": {
+        "value": "#8eb6ff",
+        "type": "color"
+      },
+      "Azul 400": {
+        "value": "#5a93f8",
+        "type": "color"
+      },
+      "Azul 500": {
+        "value": "#3a71c7",
+        "type": "color"
+      },
+      "Azul 600": {
+        "value": "#1c519b",
+        "type": "color"
+      },
+      "Azul 700": {
+        "value": "#0d264a",
+        "type": "color"
+      },
+      "Azul 200": {
+        "value": "#e0ebff",
+        "type": "color"
+      }
+    },
+    "Verde": {
+      "Verde 100": {
+        "value": "#ebfaf3",
+        "type": "color"
+      },
+      "Verde 300": {
+        "value": "#68c99a",
+        "type": "color"
+      },
+      "Verde 400": {
+        "value": "#55a37d",
+        "type": "color"
+      },
+      "Verde 500": {
+        "value": "#407c5f",
+        "type": "color"
+      },
+      "Verde 600": {
+        "value": "#2a513e",
+        "type": "color"
+      },
+      "Verde 700": {
+        "value": "#172b21",
+        "type": "color"
+      },
+      "Verde 200": {
+        "value": "#cff4e2",
+        "type": "color"
+      }
+    },
+    "Amarelo": {
+      "Amarelo 100": {
+        "value": "#fff7da",
+        "type": "color"
+      },
+      "Amarelo 200": {
+        "value": "#ffeba3",
+        "type": "color"
+      },
+      "Amarelo 300": {
+        "value": "#ffc72e",
+        "type": "color"
+      },
+      "Amarelo 400": {
+        "value": "#eaac00",
+        "type": "color"
+      },
+      "Amarelo 500": {
+        "value": "#b78f00",
+        "type": "color"
+      },
+      "Amarelo 600": {
+        "value": "#5c4700",
+        "type": "color"
+      },
+      "Amarelo 700": {
+        "value": "#302600",
+        "type": "color"
+      }
+    },
+    "Vermelho": {
+      "Vermelho 100": {
+        "value": "#fcf6f6",
+        "type": "color"
+      },
+      "Vermelho 200": {
+        "value": "#f7e7e7",
+        "type": "color"
+      },
+      "Vermelho 300": {
+        "value": "#e0a8a8",
+        "type": "color"
+      },
+      "Vermelho 400": {
+        "value": "#d17d7d",
+        "type": "color"
+      },
+      "Vermelho 500": {
+        "value": "#c04b4b",
+        "type": "color"
+      },
+      "Vermelho 600": {
+        "value": "#950f0f",
+        "type": "color"
+      },
+      "Vermelho 700": {
+        "value": "#530808",
+        "type": "color"
+      }
+    },
+    "Roxo": {
+      "Roxo 100": {
+        "value": "#fbf4ff",
+        "type": "color"
+      },
+      "Roxo 200": {
+        "value": "#f4e5fe",
+        "type": "color"
+      },
+      "Roxo 300": {
+        "value": "#d7a0fb",
+        "type": "color"
+      },
+      "Roxo 400": {
+        "value": "#c372f0",
+        "type": "color"
+      },
+      "Roxo 500": {
+        "value": "#ac44c3",
+        "type": "color"
+      },
+      "Roxo 600": {
+        "value": "#880080",
+        "type": "color"
+      },
+      "Roxo 700": {
+        "value": "#4d0047",
+        "type": "color"
+      }
+    }
+  },
+  "Cores primitivas/Dark": {
+    "Cinza": {
+      "Cinza 50": {
+        "value": "#242424",
+        "type": "color"
+      },
+      "Cinza 100": {
+        "value": "#2e2e2e",
+        "type": "color"
+      },
+      "Cinza 200": {
+        "value": "#303030",
+        "type": "color"
+      },
+      "Cinza 300": {
+        "value": "#525252",
+        "type": "color"
+      },
+      "Cinza 400": {
+        "value": "#6c6c6c",
+        "type": "color"
+      },
+      "Cinza 500": {
+        "value": "#8f8f8f",
+        "type": "color"
+      },
+      "Cinza 600": {
+        "value": "#c2c2c2",
+        "type": "color"
+      },
+      "Cinza 700": {
+        "value": "#f9f9f9",
+        "type": "color"
+      },
+      "Cinza Alpha 10": {
+        "value": "#00000029",
+        "type": "color"
+      },
+      "Cinza Alpha 20": {
+        "value": "#0000003d",
+        "type": "color"
+      },
+      "Cinza Alpha 40": {
+        "value": "#00000066",
+        "type": "color"
+      },
+      "Cinza  Alpha 64": {
+        "value": "#242424a3",
+        "type": "color"
+      }
+    },
+    "Azul": {
+      "Azul 100": {
+        "value": "#002558",
+        "type": "color"
+      },
+      "Azul 300": {
+        "value": "#0067f9",
+        "type": "color"
+      },
+      "Azul 400": {
+        "value": "#4794ff",
+        "type": "color"
+      },
+      "Azul 500": {
+        "value": "#87b9ff",
+        "type": "color"
+      },
+      "Azul 600": {
+        "value": "#deecff",
+        "type": "color"
+      },
+      "Azul 700": {
+        "value": "#f2f8ff",
+        "type": "color"
+      },
+      "Azul 200": {
+        "value": "#0044a5",
+        "type": "color"
+      }
+    },
+    "Verde": {
+      "Verde 100": {
+        "value": "#002a16",
+        "type": "color"
+      },
+      "Verde 300": {
+        "value": "#00381d",
+        "type": "color"
+      },
+      "Verde 400": {
+        "value": "#006031",
+        "type": "color"
+      },
+      "Verde 500": {
+        "value": "#007d41",
+        "type": "color"
+      },
+      "Verde 600": {
+        "value": "#00a555",
+        "type": "color"
+      },
+      "Verde 700": {
+        "value": "#00df74",
+        "type": "color"
+      },
+      "Verde 200": {
+        "value": "#003019",
+        "type": "color"
+      }
+    },
+    "Amarelo": {
+      "Amarelo 100": {
+        "value": "#2f2200",
+        "type": "color"
+      },
+      "Amarelo 200": {
+        "value": "#352700",
+        "type": "color"
+      },
+      "Amarelo 300": {
+        "value": "#3e2e00",
+        "type": "color"
+      },
+      "Amarelo 400": {
+        "value": "#6a4e00",
+        "type": "color"
+      },
+      "Amarelo 500": {
+        "value": "#997000",
+        "type": "color"
+      },
+      "Amarelo 600": {
+        "value": "#b88700",
+        "type": "color"
+      },
+      "Amarelo 700": {
+        "value": "#fab700",
+        "type": "color"
+      }
+    },
+    "Vermelho": {
+      "Vermelho 100": {
+        "value": "#500000",
+        "type": "color"
+      },
+      "Vermelho 200": {
+        "value": "#590000",
+        "type": "color"
+      },
+      "Vermelho 300": {
+        "value": "#690000",
+        "type": "color"
+      },
+      "Vermelho 400": {
+        "value": "#aa0000",
+        "type": "color"
+      },
+      "Vermelho 500": {
+        "value": "#db0000",
+        "type": "color"
+      },
+      "Vermelho 600": {
+        "value": "#ff5050",
+        "type": "color"
+      },
+      "Vermelho 700": {
+        "value": "#ffadad",
+        "type": "color"
+      }
+    },
+    "Roxo": {
+      "Roxo 100": {
+        "value": "#470042",
+        "type": "color"
+      },
+      "Roxo 200": {
+        "value": "#50004b",
+        "type": "color"
+      },
+      "Roxo 300": {
+        "value": "#5d0057",
+        "type": "color"
+      },
+      "Roxo 400": {
+        "value": "#97008d",
+        "type": "color"
+      },
+      "Roxo 500": {
+        "value": "#c400b7",
+        "type": "color"
+      },
+      "Roxo 600": {
+        "value": "#ff07ee",
+        "type": "color"
+      },
+      "Roxo 700": {
+        "value": "#ffa2f9",
+        "type": "color"
+      }
+    }
+  },
+  "Cores semânticas/Default": {
+    "Background": {
+      "Superfície": {
+        "Background": {
+          "value": "{Cinza.Cinza 100}",
+          "type": "color",
+          "description": "Use como cor de background primária da sua UI"
+        },
+        "Container": {
+          "value": "{Cinza.Cinza 50}",
+          "type": "color",
+          "description": "Use a cor de background para os elementos que ficam sobre a UI, como modals, dialogs, dropdown menus, cards, floating toolbars."
+        },
+        "Modal": {
+          "value": "{Cinza.Cinza  Alpha 64}",
+          "type": "color",
+          "description": "Use como cor de fundo quando da utilização de Modal"
+        }
+      },
+      "Suporte": {
+        "Primária": {
+          "Claríssimo": {
+            "value": "{Azul.Azul 200}",
+            "type": "color"
+          },
+          "Claro": {
+            "value": "{Azul.Azul 300}",
+            "type": "color"
+          },
+          "Base": {
+            "value": "{Azul.Azul 400}",
+            "type": "color"
+          },
+          "Escuro": {
+            "value": "{Azul.Azul 500}",
+            "type": "color"
+          },
+          "Escuríssimo": {
+            "value": "{Azul.Azul 600}",
+            "type": "color"
+          },
+          "Extra Escuro": {
+            "value": "{Azul.Azul 700}",
+            "type": "color"
+          },
+          "Extra Claro": {
+            "value": "{Azul.Azul 100}",
+            "type": "color"
+          }
+        },
+        "Perigo": {
+          "Claríssimo": {
+            "value": "{Vermelho.Vermelho 200}",
+            "type": "color"
+          },
+          "Claro": {
+            "value": "{Vermelho.Vermelho 300}",
+            "type": "color"
+          },
+          "Base": {
+            "value": "{Vermelho.Vermelho 400}",
+            "type": "color"
+          },
+          "Escuro": {
+            "value": "{Vermelho.Vermelho 500}",
+            "type": "color"
+          },
+          "Escuríssimo": {
+            "value": "{Vermelho.Vermelho 600}",
+            "type": "color"
+          },
+          "Extra Escuro": {
+            "value": "{Vermelho.Vermelho 700}",
+            "type": "color"
+          },
+          "Extra Claro": {
+            "value": "{Vermelho.Vermelho 100}",
+            "type": "color"
+          }
+        },
+        "Sucesso": {
+          "Claríssimo": {
+            "value": "{Verde.Verde 200}",
+            "type": "color"
+          },
+          "Claro": {
+            "value": "{Verde.Verde 300}",
+            "type": "color"
+          },
+          "Base": {
+            "value": "{Verde.Verde 400}",
+            "type": "color"
+          },
+          "Escuro": {
+            "value": "{Verde.Verde 500}",
+            "type": "color"
+          },
+          "Escuríssimo": {
+            "value": "{Verde.Verde 600}",
+            "type": "color"
+          },
+          "Extra Escuro": {
+            "value": "{Verde.Verde 700}",
+            "type": "color"
+          },
+          "Extra Claro": {
+            "value": "{Verde.Verde 100}",
+            "type": "color"
+          }
+        },
+        "Alerta": {
+          "Claríssimo": {
+            "value": "{Amarelo.Amarelo 200}",
+            "type": "color"
+          },
+          "Claro": {
+            "value": "{Amarelo.Amarelo 300}",
+            "type": "color"
+          },
+          "Base": {
+            "value": "{Amarelo.Amarelo 400}",
+            "type": "color"
+          },
+          "Escuro": {
+            "value": "{Amarelo.Amarelo 500}",
+            "type": "color"
+          },
+          "Escuríssimo": {
+            "value": "{Amarelo.Amarelo 600}",
+            "type": "color"
+          },
+          "Extra Escuro": {
+            "value": "{Amarelo.Amarelo 700}",
+            "type": "color"
+          },
+          "Extra Claro": {
+            "value": "{Amarelo.Amarelo 100}",
+            "type": "color"
+          }
+        },
+        "Destaque": {
+          "Claríssimo": {
+            "value": "{Roxo.Roxo 200}",
+            "type": "color"
+          },
+          "Claro": {
+            "value": "{Roxo.Roxo 300}",
+            "type": "color"
+          },
+          "Base": {
+            "value": "{Roxo.Roxo 400}",
+            "type": "color"
+          },
+          "Escuro": {
+            "value": "{Roxo.Roxo 500}",
+            "type": "color"
+          },
+          "Escuríssimo": {
+            "value": "{Roxo.Roxo 600}",
+            "type": "color"
+          },
+          "Extra Escuro": {
+            "value": "{Roxo.Roxo 700}",
+            "type": "color"
+          },
+          "Extra Claro": {
+            "value": "{Roxo.Roxo 100}",
+            "type": "color"
+          }
+        },
+        "Neutro": {
+          "Claríssimo": {
+            "value": "{Cinza.Cinza 200}",
+            "type": "color"
+          },
+          "Claro": {
+            "value": "{Cinza.Cinza 300}",
+            "type": "color"
+          },
+          "Base": {
+            "value": "{Cinza.Cinza 400}",
+            "type": "color"
+          },
+          "Escuro": {
+            "value": "{Cinza.Cinza 500}",
+            "type": "color"
+          },
+          "Escuríssimo": {
+            "value": "{Cinza.Cinza 600}",
+            "type": "color"
+          },
+          "Extra Escuro": {
+            "value": "{Cinza.Cinza 700}",
+            "type": "color"
+          },
+          "Extra Claro": {
+            "value": "{Cinza.Cinza 100}",
+            "type": "color"
+          }
+        }
+      }
+    },
+    "Texto": {
+      "Conteúdo": {
+        "Primário": {
+          "value": "{Cinza.Cinza 700}",
+          "type": "color",
+          "description": "Texto principal para o fundo mais claro da interface. Usado em títulos, corpo de texto longo e rótulos de formulário obrigatórios. Garante a legibilidade máxima."
+        },
+        "Secondário": {
+          "value": "{Cinza.Cinza 600}",
+          "type": "color",
+          "description": "Texto secundário ou auxiliar. Usado para descrições, sub-rótulos, metadados (data/hora) e ícones de apoio."
+        },
+        "Perigo": {
+          "value": "{Vermelho.Vermelho 600}",
+          "type": "color",
+          "description": "Mensagens de erro críticas, feedback negativo ou para indicar uma ação destrutiva. (Ex: \"Senha inválida\", \"Conta Deletada\", links de \"Excluir\")."
+        },
+        "Terciário": {
+          "value": "{Cinza.Cinza 500}",
+          "type": "color",
+          "description": "Texto terciário ou texto que precisa de um contraste ainda mais sutil. Usado em textos de placeholders, hints de formulário e descrições em cartões com fundos mais escuros que o padrão."
+        },
+        "Desabilitado": {
+          "value": "{Cinza.Cinza 400}",
+          "type": "color",
+          "description": "Texto inativo em botões e elementos de formulário indisponíveis. Indica ao usuário que a ação não pode ser realizada no momento (por exemplo, campos bloqueados ou um botão de envio incompleto)."
+        },
+        "Info": {
+          "value": "{Azul.Azul 500}",
+          "type": "color",
+          "description": "Elementos de texto interativos e Calls to Action (CTAs) em links de texto ou botões sem preenchimento (Ghost Button). Indica o caminho principal do usuário."
+        },
+        "Inverso": {
+          "value": "{Cinza.Cinza 50}",
+          "type": "color",
+          "description": "Para fundos escuros (ex: cabeçalhos escuros com texto branco)."
+        },
+        "Sucesso": {
+          "value": "{Verde.Verde 600}",
+          "type": "color",
+          "description": "Mensagens de confirmação de sucesso, status positivo ou feedback de conclusão. (Ex: \"Configurações Salvas\", \"Pagamento Aprovado\")."
+        },
+        "Alerta": {
+          "value": "{Amarelo.Amarelo 500}",
+          "type": "color",
+          "description": "Mensagens de aviso, informações que requerem atenção, mas não bloqueiam a ação. (Ex: \"Sua sessão irá expirar em 5 minutos\", \"Campos opcionais não preenchidos\")."
+        }
+      },
+      "Suporte": {
+        "Alerta": {
+          "Claro": {
+            "value": "{Amarelo.Amarelo 200}",
+            "type": "color",
+            "description": "Texto sobre superfícies com preenchimento leve de alerta (para alerts ou tags)."
+          },
+          "Escuro": {
+            "value": "{Amarelo.Amarelo 600}",
+            "type": "color",
+            "description": "Destaques de alta importância em alertas. Usado para garantir contraste em textos de aviso sobre fundos claros."
+          },
+          "Base": {
+            "value": "{Amarelo.Amarelo 400}",
+            "type": "color",
+            "description": "Mensagens de aviso, informações que requerem atenção, mas não bloqueiam a ação. (Ex: \"Sua sessão irá expirar em 5 minutos\", \"Campos opcionais não preenchidos\")."
+          },
+          "Claríssimo": {
+            "value": "{Amarelo.Amarelo 100}",
+            "type": "color",
+            "description": "Texto sobre superfícies com preenchimento leve de alerta (para alerts ou tags)."
+          },
+          "Escuríssimo": {
+            "value": "{Amarelo.Amarelo 700}",
+            "type": "color",
+            "description": "Destaques de alta importância em alertas. Usado para garantir contraste em textos de aviso sobre fundos claros."
+          }
+        },
+        "Primária": {
+          "Claro": {
+            "value": "{Azul.Azul 200}",
+            "type": "color",
+            "description": "Texto sobre superfícies preenchidas com a cor Primary-Base ou Primary-Dark."
+          },
+          "Escuro": {
+            "value": "{Azul.Azul 600}",
+            "type": "color",
+            "description": "Usado para o estado de :hover ou :active de links e botões primários. Indica ao usuário que a ação está prestes a ser executada."
+          },
+          "Base": {
+            "value": "{Azul.Azul 400}",
+            "type": "color",
+            "description": "Elementos de texto interativos e Calls to Action (CTAs) em links de texto ou botões sem preenchimento (Ghost Button). Indica o caminho principal do usuário."
+          },
+          "Claríssimo": {
+            "value": "{Azul.Azul 100}",
+            "type": "color",
+            "description": "Uso muito específico em gráficos ou ilustrações que utilizam a cor de marca. Evitar o uso em textos de interface padrão devido ao baixo contraste em fundos claros."
+          },
+          "Escuríssimo": {
+            "value": "{Azul.Azul 700}",
+            "type": "color",
+            "description": "Usado em títulos ou destaques textuais que precisam da identidade visual da marca, mas sem a função de CTA. (Ex: \"Bem-vindo ao [Nome da Marca]\")."
+          }
+        },
+        "Perigo": {
+          "Claro": {
+            "value": "{Vermelho.Vermelho 200}",
+            "type": "color",
+            "description": "Texto sobre superfícies com preenchimento leve de perigo (para alerts de erro ou formulários)."
+          },
+          "Escuro": {
+            "value": "{Vermelho.Vermelho 600}",
+            "type": "color",
+            "description": "Mensagens de erro críticas, feedback negativo ou para indicar uma ação destrutiva. (Ex: \"Senha inválida\", \"Conta Deletada\", links de \"Excluir\")."
+          },
+          "Base": {
+            "value": "{Vermelho.Vermelho 400}",
+            "type": "color",
+            "description": "Texto sobre superfícies com preenchimento leve de perigo (para alerts de erro ou formulários)."
+          },
+          "Claríssimo": {
+            "value": "{Vermelho.Vermelho 100}",
+            "type": "color",
+            "description": "Texto sobre superfícies com preenchimento leve de perigo (para alerts de erro ou formulários)."
+          },
+          "Escuríssimo": {
+            "value": "{Vermelho.Vermelho 700}",
+            "type": "color",
+            "description": "Destaques em mensagens de erro para aumentar o impacto visual. Usado para o estado de :hover em botões de exclusão."
+          }
+        },
+        "Sucesso": {
+          "Claro": {
+            "value": "{Verde.Verde 200}",
+            "type": "color",
+            "description": "Texto sobre superfícies com preenchimento leve de sucesso (para alerts ou tags)."
+          },
+          "Escuro": {
+            "value": "{Verde.Verde 600}",
+            "type": "color",
+            "description": "Usado para criar um contraste mais forte em alertas ou banners de sucesso."
+          },
+          "Base": {
+            "value": "{Verde.Verde 400}",
+            "type": "color",
+            "description": "Mensagens de confirmação de sucesso, status positivo ou feedback de conclusão. (Ex: \"Configurações Salvas\", \"Pagamento Aprovado\")."
+          },
+          "Claríssimo": {
+            "value": "{Verde.Verde 100}",
+            "type": "color",
+            "description": "Texto sobre superfícies com preenchimento leve de sucesso (para alerts ou tags)."
+          },
+          "Escuríssimo": {
+            "value": "{Verde.Verde 700}",
+            "type": "color",
+            "description": "Usado para criar um contraste mais forte em alertas ou banners de sucesso."
+          }
+        },
+        "Destaque": {
+          "Claro": {
+            "value": "{Roxo.Roxo 200}",
+            "type": "color",
+            "description": "Texto em fundos com preenchimento Secondary-Base."
+          },
+          "Escuro": {
+            "value": "{Roxo.Roxo 600}",
+            "type": "color",
+            "description": "Use em componentes interativos coloridos"
+          },
+          "Base": {
+            "value": "{Roxo.Roxo 400}",
+            "type": "color",
+            "description": "Texto que precisa ser interativo (link) mas não é o caminho principal da interface. Usado em ações menos prioritárias ou links secundários em rodapés."
+          },
+          "Claríssimo": {
+            "value": "{Roxo.Roxo 100}",
+            "type": "color",
+            "description": "Texto em fundos com preenchimento Secondary-Base."
+          },
+          "Escuríssimo": {
+            "value": "{Roxo.Roxo 700}",
+            "type": "color",
+            "description": "Use em componentes interativos coloridos"
+          }
+        },
+        "Neutro": {
+          "Claríssimo": {
+            "value": "{Cinza.Cinza 50}",
+            "type": "color",
+            "description": "Texto de destaque sobre fundos muito escuros (quase pretos) ou em elementos de interface que requerem alto contraste, como a barra de navegação global escura."
+          },
+          "Claro": {
+            "value": "{Cinza.Cinza 200}",
+            "type": "color",
+            "description": "Texto em fundos coloridos, escuros ou botões preenchidos. Deve ser usado com moderação, apenas onde for necessário inverter a cor para manter a legibilidade."
+          },
+          "Base": {
+            "value": "{Cinza.Cinza 400}",
+            "type": "color",
+            "description": "Texto terciário ou texto que precisa de um contraste ainda mais sutil. Usado em textos de placeholders, hints de formulário e descrições em cartões com fundos mais escuros que o padrão."
+          },
+          "Escuro": {
+            "value": "{Cinza.Cinza 600}",
+            "type": "color",
+            "description": "Texto secundário ou auxiliar. Usado para descrições, sub-rótulos, metadados (data/hora) e ícones de apoio."
+          },
+          "Escuríssimo": {
+            "value": "{Cinza.Cinza 700}",
+            "type": "color",
+            "description": "Texto principal para o fundo mais claro da interface. Usado em títulos, corpo de texto longo e rótulos de formulário obrigatórios. Garante a legibilidade máxima."
+          }
+        }
+      }
+    },
+    "Ícone": {
+      "Neutro": {
+        "Claríssimo": {
+          "value": "{Cinza.Cinza 50}",
+          "type": "color",
+          "description": "Obrigatório em fundos escuros ou coloridos (preenchimento de botões, barras escuras, etc.). Garante o contraste máximo em cenários onde o fundo não é branco. Ícones descritivos (metadados, divisores, ícones informativos). O uso dos tons Escuríssimo/Escuro é fundamental para ícones estruturais e legibilidade máxima."
+        },
+        "Base": {
+          "value": "{Cinza.Cinza 400}",
+          "type": "color",
+          "description": "Principalmente usado para o estado padrão (default) de ícones interativos (Ex: ícones de Primary em links, ou ícones de Success/Danger em mensagens de feedback). Ícones descritivos (metadados, divisores, ícones informativos). O uso dos tons Escuríssimo/Escuro é fundamental para ícones estruturais e legibilidade máxima."
+        },
+        "Escuro": {
+          "value": "{Cinza.Cinza 500}",
+          "type": "color",
+          "description": "O tom mais comum para a maioria dos ícones de interface. Usado para acompanhar texto de corpo ou em elementos interativos com contraste balanceado. Ícones descritivos (metadados, divisores, ícones informativos). O uso dos tons Escuríssimo/Escuro é fundamental para ícones estruturais e legibilidade máxima."
+        },
+        "Claro": {
+          "value": "{Cinza.Cinza 300}",
+          "type": "color",
+          "description": "Usado para o estado de interação (:hover ou :active) de ícones interativos, ou quando o ícone precisa ser ligeiramente mais claro para se destacar de um fundo que já é de tonalidade Base (Ex: ícone de Success sobre um fundo de Success-Base). Ícones descritivos (metadados, divisores, ícones informativos). O uso dos tons Escuríssimo/Escuro é fundamental para ícones estruturais e legibilidade máxima."
+        },
+        "Escuríssimo": {
+          "value": "{Cinza.Cinza 600}",
+          "type": "color",
+          "description": "Ícones descritivos (metadados, divisores, ícones informativos). O uso dos tons Escuríssimo/Escuro é fundamental para ícones estruturais e legibilidade máxima."
+        },
+        "Extra Escuro": {
+          "value": "{Cinza.Cinza 700}",
+          "type": "color",
+          "description": "Ícones descritivos (metadados, divisores, ícones informativos). O uso dos tons Escuríssimo/Escuro é fundamental para ícones estruturais e legibilidade máxima."
+        }
+      },
+      "Primária": {
+        "Claríssimo": {
+          "value": "{Azul.Azul 200}",
+          "type": "color",
+          "description": "Obrigatório em fundos escuros ou coloridos (preenchimento de botões, barras escuras, etc.). Garante o contraste máximo em cenários onde o fundo não é branco. Ícones interativos (links, botões, ícones de navegação de marca). O uso do tom Base define o estado padrão, enquanto o Escuro pode ser reservado para o estado de foco ou hover."
+        },
+        "Base": {
+          "value": "{Azul.Azul 400}",
+          "type": "color",
+          "description": "Principalmente usado para o estado padrão (default) de ícones interativos (Ex: ícones de Primary em links, ou ícones de Success/Danger em mensagens de feedback). Ícones interativos (links, botões, ícones de navegação de marca). O uso do tom Base define o estado padrão, enquanto o Escuro pode ser reservado para o estado de foco ou hover."
+        },
+        "Escuro": {
+          "value": "{Azul.Azul 500}",
+          "type": "color",
+          "description": "O tom mais comum para a maioria dos ícones de interface. Usado para acompanhar texto de corpo ou em elementos interativos com contraste balanceado. Ícones interativos (links, botões, ícones de navegação de marca). O uso do tom Base define o estado padrão, enquanto o Escuro pode ser reservado para o estado de foco ou hover. Hierarquia Padrão. O tom mais comum para a maioria dos ícones de interface. Usado para acompanhar texto de corpo (color-text-neutral-dark) ou em elementos interativos com contraste balanceado."
+        },
+        "Claro": {
+          "value": "{Azul.Azul 300}",
+          "type": "color",
+          "description": "Usado para o estado de interação (:hover ou :active) de ícones interativos, ou quando o ícone precisa ser ligeiramente mais claro para se destacar de um fundo que já é de tonalidade Base (Ex: ícone de Success sobre um fundo de Success-Base). Ícones interativos (links, botões, ícones de navegação de marca). O uso do tom Base define o estado padrão, enquanto o Escuro pode ser reservado para o estado de foco ou hover."
+        },
+        "Escuríssimo": {
+          "value": "{Azul.Azul 600}",
+          "type": "color",
+          "description": "Ícones interativos (links, botões, ícones de navegação de marca). O uso do tom Base define o estado padrão, enquanto o Escuro pode ser reservado para o estado de foco ou hover. Usado em ícones principais que exigem o maior contraste em fundos claros (Ex: ícones de navegação principal, ícones dentro de títulos ou cabeçalhos de seção)."
+        },
+        "Extra Escuro": {
+          "value": "{Azul.Azul 700}",
+          "type": "color",
+          "description": "Ícones interativos (links, botões, ícones de navegação de marca). O uso do tom Base define o estado padrão, enquanto o Escuro pode ser reservado para o estado de foco ou hover. Usado em ícones principais que exigem o maior contraste em fundos claros (Ex: ícones de navegação principal, ícones dentro de títulos ou cabeçalhos de seção)."
+        }
+      },
+      "Sucesso": {
+        "Claríssimo": {
+          "value": "{Verde.Verde 200}",
+          "type": "color",
+          "description": "Obrigatório em fundos escuros ou coloridos (preenchimento de botões, barras escuras, etc.). Garante o contraste máximo em cenários onde o fundo não é branco. Reforçar status positivo, feedback de ação concluída (Ex: um check verde). Usar Base ou Escuro para garantir que a mensagem de sucesso seja clara e visível."
+        },
+        "Base": {
+          "value": "{Verde.Verde 400}",
+          "type": "color",
+          "description": "Principalmente usado para o estado padrão (default) de ícones interativos (Ex: ícones de Primary em links, ou ícones de Success/Danger em mensagens de feedback). Reforçar status positivo, feedback de ação concluída (Ex: um check verde). Usar Base ou Escuro para garantir que a mensagem de sucesso seja clara e visível."
+        },
+        "Escuro": {
+          "value": "{Verde.Verde 500}",
+          "type": "color",
+          "description": "O tom mais comum para a maioria dos ícones de interface. Usado para acompanhar texto de corpo ou em elementos interativos com contraste balanceado. Reforçar status positivo, feedback de ação concluída (Ex: um check verde). Usar Base ou Escuro para garantir que a mensagem de sucesso seja clara e visível."
+        },
+        "Claro": {
+          "value": "{Verde.Verde 300}",
+          "type": "color",
+          "description": "Usado para o estado de interação (:hover ou :active) de ícones interativos, ou quando o ícone precisa ser ligeiramente mais claro para se destacar de um fundo que já é de tonalidade Base (Ex: ícone de Success sobre um fundo de Success-Base). Reforçar status positivo, feedback de ação concluída (Ex: um check verde). Usar Base ou Escuro para garantir que a mensagem de sucesso seja clara e visível."
+        },
+        "Escuríssimo": {
+          "value": "{Verde.Verde 600}",
+          "type": "color",
+          "description": "Reforçar status positivo, feedback de ação concluída (Ex: um check verde). Usar Base ou Escuro para garantir que a mensagem de sucesso seja clara e visível. Usado em ícones principais que exigem o maior contraste em fundos claros (Ex: ícones de navegação principal, ícones dentro de títulos ou cabeçalhos de seção)."
+        },
+        "Extra Escuro": {
+          "value": "{Verde.Verde 700}",
+          "type": "color",
+          "description": "Reforçar status positivo, feedback de ação concluída (Ex: um check verde). Usar Base ou Escuro para garantir que a mensagem de sucesso seja clara e visível. Usado em ícones principais que exigem o maior contraste em fundos claros (Ex: ícones de navegação principal, ícones dentro de títulos ou cabeçalhos de seção)."
+        }
+      },
+      "Alerta": {
+        "Claríssimo": {
+          "value": "{Amarelo.Amarelo 200}",
+          "type": "color",
+          "description": "Obrigatório em fundos escuros ou coloridos (preenchimento de botões, barras escuras, etc.). Garante o contraste máximo em cenários onde o fundo não é branco. Ícones que indicam cautela ou atenção, mas não erro (Ex: um triângulo de aviso). Usar tons Escuro ou Escuríssimo para que o ícone não se perca em fundos claros."
+        },
+        "Base": {
+          "value": "{Amarelo.Amarelo 400}",
+          "type": "color",
+          "description": "Principalmente usado para o estado padrão (default) de ícones interativos (Ex: ícones de Primary em links, ou ícones de Success/Danger em mensagens de feedback). Ícones que indicam cautela ou atenção, mas não erro (Ex: um triângulo de aviso). Usar tons Escuro ou Escuríssimo para que o ícone não se perca em fundos claros."
+        },
+        "Escuro": {
+          "value": "{Amarelo.Amarelo 500}",
+          "type": "color",
+          "description": "O tom mais comum para a maioria dos ícones de interface. Usado para acompanhar texto de corpo ou em elementos interativos com contraste balanceado. Ícones que indicam cautela ou atenção, mas não erro (Ex: um triângulo de aviso). Usar tons Escuro ou Escuríssimo para que o ícone não se perca em fundos claros."
+        },
+        "Claro": {
+          "value": "{Amarelo.Amarelo 300}",
+          "type": "color",
+          "description": "Usado para o estado de interação (:hover ou :active) de ícones interativos, ou quando o ícone precisa ser ligeiramente mais claro para se destacar de um fundo que já é de tonalidade Base (Ex: ícone de Success sobre um fundo de Success-Base). Ícones que indicam cautela ou atenção, mas não erro (Ex: um triângulo de aviso). Usar tons Escuro ou Escuríssimo para que o ícone não se perca em fundos claros."
+        },
+        "Escuríssimo": {
+          "value": "{Amarelo.Amarelo 600}",
+          "type": "color",
+          "description": "Ícones que indicam cautela ou atenção, mas não erro (Ex: um triângulo de aviso). Usar tons Escuro ou Escuríssimo para que o ícone não se perca em fundos claros. Usado em ícones principais que exigem o maior contraste em fundos claros (Ex: ícones de navegação principal, ícones dentro de títulos ou cabeçalhos de seção)."
+        },
+        "Extra Escuro": {
+          "value": "{Amarelo.Amarelo 700}",
+          "type": "color",
+          "description": "Ícones que indicam cautela ou atenção, mas não erro (Ex: um triângulo de aviso). Usar tons Escuro ou Escuríssimo para que o ícone não se perca em fundos claros. Usado em ícones principais que exigem o maior contraste em fundos claros (Ex: ícones de navegação principal, ícones dentro de títulos ou cabeçalhos de seção)."
+        }
+      },
+      "Perigo": {
+        "Claríssimo": {
+          "value": "{Vermelho.Vermelho 200}",
+          "type": "color",
+          "description": "Obrigatório em fundos escuros ou coloridos (preenchimento de botões, barras escuras, etc.). Garante o contraste máximo em cenários onde o fundo não é branco. Ícones que indicam erro, falha ou ação destrutiva (Ex: o ícone 'x' em mensagens de erro ou lixeira em ações de exclusão). Usar tons Base ou Escuro para sinalizar a gravidade imediatamente."
+        },
+        "Base": {
+          "value": "{Vermelho.Vermelho 400}",
+          "type": "color",
+          "description": "Principalmente usado para o estado padrão (default) de ícones interativos (Ex: ícones de Primary em links, ou ícones de Success/Danger em mensagens de feedback). Ícones que indicam erro, falha ou ação destrutiva (Ex: o ícone 'x' em mensagens de erro ou lixeira em ações de exclusão). Usar tons Base ou Escuro para sinalizar a gravidade imediatamente."
+        },
+        "Escuro": {
+          "value": "{Vermelho.Vermelho 500}",
+          "type": "color",
+          "description": "O tom mais comum para a maioria dos ícones de interface. Usado para acompanhar texto de corpo ou em elementos interativos com contraste balanceado. Ícones que indicam erro, falha ou ação destrutiva (Ex: o ícone 'x' em mensagens de erro ou lixeira em ações de exclusão). Usar tons Base ou Escuro para sinalizar a gravidade imediatamente."
+        },
+        "Claro": {
+          "value": "{Vermelho.Vermelho 300}",
+          "type": "color",
+          "description": "Usado para o estado de interação (:hover ou :active) de ícones interativos, ou quando o ícone precisa ser ligeiramente mais claro para se destacar de um fundo que já é de tonalidade Base (Ex: ícone de Success sobre um fundo de Success-Base). Ícones que indicam erro, falha ou ação destrutiva (Ex: o ícone 'x' em mensagens de erro ou lixeira em ações de exclusão). Usar tons Base ou Escuro para sinalizar a gravidade imediatamente."
+        },
+        "Escuríssimo": {
+          "value": "{Vermelho.Vermelho 600}",
+          "type": "color",
+          "description": "Ícones que indicam erro, falha ou ação destrutiva (Ex: o ícone 'x' em mensagens de erro ou lixeira em ações de exclusão). Usar tons Base ou Escuro para sinalizar a gravidade imediatamente. Usado em ícones principais que exigem o maior contraste em fundos claros (Ex: ícones de navegação principal, ícones dentro de títulos ou cabeçalhos de seção)."
+        },
+        "Extra Escuro": {
+          "value": "{Vermelho.Vermelho 700}",
+          "type": "color",
+          "description": "Ícones que indicam erro, falha ou ação destrutiva (Ex: o ícone 'x' em mensagens de erro ou lixeira em ações de exclusão). Usar tons Base ou Escuro para sinalizar a gravidade imediatamente. Usado em ícones principais que exigem o maior contraste em fundos claros (Ex: ícones de navegação principal, ícones dentro de títulos ou cabeçalhos de seção)."
+        }
+      },
+      "Destaque": {
+        "Claríssimo": {
+          "value": "{Roxo.Roxo 200}",
+          "type": "color",
+          "description": "Obrigatório em fundos escuros ou coloridos (preenchimento de botões, barras escuras, etc.). Garante o contraste máximo em cenários onde o fundo não é branco. Ícones interativos (links, botões, ícones de navegação de marca). O uso do tom Base define o estado padrão, enquanto o Escuro pode ser reservado para o estado de foco ou hover."
+        },
+        "Base": {
+          "value": "{Roxo.Roxo 400}",
+          "type": "color",
+          "description": "Principalmente usado para o estado padrão (default) de ícones interativos (Ex: ícones de Primary em links, ou ícones de Success/Danger em mensagens de feedback). Ícones interativos (links, botões, ícones de navegação de marca). O uso do tom Base define o estado padrão, enquanto o Escuro pode ser reservado para o estado de foco ou hover."
+        },
+        "Escuro": {
+          "value": "{Roxo.Roxo 500}",
+          "type": "color",
+          "description": "O tom mais comum para a maioria dos ícones de interface. Usado para acompanhar texto de corpo ou em elementos interativos com contraste balanceado. Ícones interativos (links, botões, ícones de navegação de marca). O uso do tom Base define o estado padrão, enquanto o Escuro pode ser reservado para o estado de foco ou hover."
+        },
+        "Claro": {
+          "value": "{Roxo.Roxo 300}",
+          "type": "color",
+          "description": "Usado para o estado de interação (:hover ou :active) de ícones interativos, ou quando o ícone precisa ser ligeiramente mais claro para se destacar de um fundo que já é de tonalidade Base (Ex: ícone de Success sobre um fundo de Success-Base). Ícones interativos (links, botões, ícones de navegação de marca). O uso do tom Base define o estado padrão, enquanto o Escuro pode ser reservado para o estado de foco ou hover."
+        },
+        "Escuríssimo": {
+          "value": "{Roxo.Roxo 600}",
+          "type": "color",
+          "description": "Ícones interativos (links, botões, ícones de navegação de marca). O uso do tom Base define o estado padrão, enquanto o Escuro pode ser reservado para o estado de foco ou hover. Usado em ícones principais que exigem o maior contraste em fundos claros (Ex: ícones de navegação principal, ícones dentro de títulos ou cabeçalhos de seção)."
+        },
+        "Extra Escuro": {
+          "value": "{Roxo.Roxo 700}",
+          "type": "color",
+          "description": "Ícones interativos (links, botões, ícones de navegação de marca). O uso do tom Base define o estado padrão, enquanto o Escuro pode ser reservado para o estado de foco ou hover. Usado em ícones principais que exigem o maior contraste em fundos claros (Ex: ícones de navegação principal, ícones dentro de títulos ou cabeçalhos de seção)."
+        }
+      },
+      "Marca TCU": {
+        "Green TCU": {
+          "value": "#008237",
+          "type": "color",
+          "description": "Cor da marca do TCU"
+        },
+        "Yellow TCU": {
+          "value": "#ffcc00",
+          "type": "color",
+          "description": "Cor da marca do TCU"
+        },
+        "Blue TCU": {
+          "value": "#2b2171",
+          "type": "color",
+          "description": "Cor da marca do TCU"
+        }
+      }
+    },
+    "Borda": {
+      "Neutro": {
+        "Claríssimo": {
+          "value": "{Cinza.Cinza 200}",
+          "type": "color"
+        },
+        "Claro": {
+          "value": "{Cinza.Cinza 300}",
+          "type": "color"
+        },
+        "Base": {
+          "value": "{Cinza.Cinza 400}",
+          "type": "color"
+        },
+        "Escuro": {
+          "value": "{Cinza.Cinza 500}",
+          "type": "color"
+        },
+        "Escuríssimo": {
+          "value": "{Cinza.Cinza 600}",
+          "type": "color"
+        }
+      },
+      "Primária": {
+        "Claríssimo": {
+          "value": "{Azul.Azul 200}",
+          "type": "color"
+        },
+        "Claro": {
+          "value": "{Azul.Azul 300}",
+          "type": "color"
+        },
+        "Base": {
+          "value": "{Azul.Azul 400}",
+          "type": "color"
+        },
+        "Escuro": {
+          "value": "{Azul.Azul 500}",
+          "type": "color"
+        },
+        "Escuríssimo": {
+          "value": "{Azul.Azul 600}",
+          "type": "color"
+        }
+      },
+      "Sucesso": {
+        "Claríssimo": {
+          "value": "{Verde.Verde 200}",
+          "type": "color"
+        },
+        "Claro": {
+          "value": "{Verde.Verde 300}",
+          "type": "color"
+        },
+        "Base": {
+          "value": "{Verde.Verde 400}",
+          "type": "color"
+        },
+        "Escuro": {
+          "value": "{Verde.Verde 500}",
+          "type": "color"
+        },
+        "Escuríssimo": {
+          "value": "{Verde.Verde 600}",
+          "type": "color"
+        }
+      },
+      "Perigo": {
+        "Claríssimo": {
+          "value": "{Vermelho.Vermelho 200}",
+          "type": "color"
+        },
+        "Claro": {
+          "value": "{Vermelho.Vermelho 300}",
+          "type": "color"
+        },
+        "Base": {
+          "value": "{Vermelho.Vermelho 400}",
+          "type": "color"
+        },
+        "Escuro": {
+          "value": "{Vermelho.Vermelho 500}",
+          "type": "color"
+        },
+        "Escuríssimo": {
+          "value": "{Vermelho.Vermelho 600}",
+          "type": "color"
+        }
+      },
+      "Alerta": {
+        "Claríssimo": {
+          "value": "{Amarelo.Amarelo 200}",
+          "type": "color"
+        },
+        "Claro": {
+          "value": "{Amarelo.Amarelo 300}",
+          "type": "color"
+        },
+        "Base": {
+          "value": "{Amarelo.Amarelo 400}",
+          "type": "color"
+        },
+        "Escuro": {
+          "value": "{Amarelo.Amarelo 500}",
+          "type": "color"
+        },
+        "Escuríssimo": {
+          "value": "{Amarelo.Amarelo 600}",
+          "type": "color"
+        }
+      },
+      "Destaque": {
+        "Claríssimo": {
+          "value": "{Roxo.Roxo 200}",
+          "type": "color"
+        },
+        "Claro": {
+          "value": "{Roxo.Roxo 300}",
+          "type": "color"
+        },
+        "Base": {
+          "value": "{Roxo.Roxo 400}",
+          "type": "color"
+        },
+        "Escuro": {
+          "value": "{Roxo.Roxo 500}",
+          "type": "color"
+        },
+        "Escuríssimo": {
+          "value": "{Roxo.Roxo 600}",
+          "type": "color"
+        }
+      }
+    }
+  },
+  "Cores semânticas/Dark": {
+    "Background": {
+      "Superfície": {
+        "Background": {
+          "value": "{Cinza.Cinza 50}",
+          "type": "color",
+          "description": "Use como cor de background primária da sua UI"
+        },
+        "Container": {
+          "value": "{Cinza.Cinza 100}",
+          "type": "color",
+          "description": "Use a cor de background para os elementos que ficam sobre a UI, como modals, dialogs, dropdown menus, cards, floating toolbars."
+        },
+        "Modal": {
+          "value": "{Cinza.Cinza  Alpha 64}",
+          "type": "color",
+          "description": "Use como cor de fundo quando da utilização de Modal"
+        }
+      },
+      "Suporte": {
+        "Primária": {
+          "Claríssimo": {
+            "value": "{Azul.Azul 200}",
+            "type": "color"
+          },
+          "Claro": {
+            "value": "{Azul.Azul 300}",
+            "type": "color"
+          },
+          "Base": {
+            "value": "{Azul.Azul 400}",
+            "type": "color"
+          },
+          "Escuro": {
+            "value": "{Azul.Azul 500}",
+            "type": "color"
+          },
+          "Escuríssimo": {
+            "value": "{Azul.Azul 600}",
+            "type": "color"
+          },
+          "Extra Escuro": {
+            "value": "{Azul.Azul 700}",
+            "type": "color"
+          },
+          "Extra Claro": {
+            "value": "{Azul.Azul 100}",
+            "type": "color"
+          }
+        },
+        "Perigo": {
+          "Claríssimo": {
+            "value": "{Vermelho.Vermelho 200}",
+            "type": "color"
+          },
+          "Claro": {
+            "value": "{Vermelho.Vermelho 300}",
+            "type": "color"
+          },
+          "Base": {
+            "value": "{Vermelho.Vermelho 400}",
+            "type": "color"
+          },
+          "Escuro": {
+            "value": "{Vermelho.Vermelho 500}",
+            "type": "color"
+          },
+          "Escuríssimo": {
+            "value": "{Vermelho.Vermelho 600}",
+            "type": "color"
+          },
+          "Extra Escuro": {
+            "value": "{Vermelho.Vermelho 700}",
+            "type": "color"
+          },
+          "Extra Claro": {
+            "value": "{Vermelho.Vermelho 100}",
+            "type": "color"
+          }
+        },
+        "Sucesso": {
+          "Claríssimo": {
+            "value": "{Verde.Verde 200}",
+            "type": "color"
+          },
+          "Claro": {
+            "value": "{Verde.Verde 300}",
+            "type": "color"
+          },
+          "Base": {
+            "value": "{Verde.Verde 400}",
+            "type": "color"
+          },
+          "Escuro": {
+            "value": "{Verde.Verde 500}",
+            "type": "color"
+          },
+          "Escuríssimo": {
+            "value": "{Verde.Verde 600}",
+            "type": "color"
+          },
+          "Extra Escuro": {
+            "value": "{Verde.Verde 700}",
+            "type": "color"
+          },
+          "Extra Claro": {
+            "value": "{Verde.Verde 100}",
+            "type": "color"
+          }
+        },
+        "Alerta": {
+          "Claríssimo": {
+            "value": "{Amarelo.Amarelo 200}",
+            "type": "color"
+          },
+          "Claro": {
+            "value": "{Amarelo.Amarelo 300}",
+            "type": "color"
+          },
+          "Base": {
+            "value": "{Amarelo.Amarelo 400}",
+            "type": "color"
+          },
+          "Escuro": {
+            "value": "{Amarelo.Amarelo 500}",
+            "type": "color"
+          },
+          "Escuríssimo": {
+            "value": "{Amarelo.Amarelo 600}",
+            "type": "color"
+          },
+          "Extra Escuro": {
+            "value": "{Amarelo.Amarelo 700}",
+            "type": "color"
+          },
+          "Extra Claro": {
+            "value": "{Amarelo.Amarelo 100}",
+            "type": "color"
+          }
+        },
+        "Destaque": {
+          "Claríssimo": {
+            "value": "{Roxo.Roxo 200}",
+            "type": "color"
+          },
+          "Claro": {
+            "value": "{Roxo.Roxo 300}",
+            "type": "color"
+          },
+          "Base": {
+            "value": "{Roxo.Roxo 400}",
+            "type": "color"
+          },
+          "Escuro": {
+            "value": "{Roxo.Roxo 500}",
+            "type": "color"
+          },
+          "Escuríssimo": {
+            "value": "{Roxo.Roxo 600}",
+            "type": "color"
+          },
+          "Extra Escuro": {
+            "value": "{Roxo.Roxo 700}",
+            "type": "color"
+          },
+          "Extra Claro": {
+            "value": "{Roxo.Roxo 100}",
+            "type": "color"
+          }
+        },
+        "Neutro": {
+          "Claríssimo": {
+            "value": "{Cinza.Cinza 200}",
+            "type": "color"
+          },
+          "Claro": {
+            "value": "{Cinza.Cinza 300}",
+            "type": "color"
+          },
+          "Base": {
+            "value": "{Cinza.Cinza 400}",
+            "type": "color"
+          },
+          "Escuro": {
+            "value": "{Cinza.Cinza 500}",
+            "type": "color"
+          },
+          "Escuríssimo": {
+            "value": "{Cinza.Cinza 600}",
+            "type": "color"
+          },
+          "Extra Escuro": {
+            "value": "{Cinza.Cinza 700}",
+            "type": "color"
+          },
+          "Extra Claro": {
+            "value": "{Cinza.Cinza 100}",
+            "type": "color"
+          }
+        }
+      }
+    },
+    "Texto": {
+      "Conteúdo": {
+        "Primário": {
+          "value": "{Cinza.Cinza 700}",
+          "type": "color",
+          "description": "Texto principal para o fundo mais claro da interface. Usado em títulos, corpo de texto longo e rótulos de formulário obrigatórios. Garante a legibilidade máxima."
+        },
+        "Secondário": {
+          "value": "{Cinza.Cinza 600}",
+          "type": "color",
+          "description": "Texto secundário ou auxiliar. Usado para descrições, sub-rótulos, metadados (data/hora) e ícones de apoio."
+        },
+        "Perigo": {
+          "value": "{Vermelho.Vermelho 600}",
+          "type": "color",
+          "description": "Mensagens de erro críticas, feedback negativo ou para indicar uma ação destrutiva. (Ex: \"Senha inválida\", \"Conta Deletada\", links de \"Excluir\")."
+        },
+        "Terciário": {
+          "value": "{Cinza.Cinza 500}",
+          "type": "color",
+          "description": "Texto terciário ou texto que precisa de um contraste ainda mais sutil. Usado em textos de placeholders, hints de formulário e descrições em cartões com fundos mais escuros que o padrão."
+        },
+        "Desabilitado": {
+          "value": "{Cinza.Cinza 400}",
+          "type": "color",
+          "description": "Texto inativo em botões e elementos de formulário indisponíveis. Indica ao usuário que a ação não pode ser realizada no momento (por exemplo, campos bloqueados ou um botão de envio incompleto)."
+        },
+        "Info": {
+          "value": "{Azul.Azul 500}",
+          "type": "color",
+          "description": "Elementos de texto interativos e Calls to Action (CTAs) em links de texto ou botões sem preenchimento (Ghost Button). Indica o caminho principal do usuário."
+        },
+        "Inverso": {
+          "value": "{Cinza.Cinza 50}",
+          "type": "color",
+          "description": "Para fundos escuros (ex: cabeçalhos escuros com texto branco)."
+        },
+        "Sucesso": {
+          "value": "{Verde.Verde 600}",
+          "type": "color",
+          "description": "Mensagens de confirmação de sucesso, status positivo ou feedback de conclusão. (Ex: \"Configurações Salvas\", \"Pagamento Aprovado\")."
+        },
+        "Alerta": {
+          "value": "{Amarelo.Amarelo 500}",
+          "type": "color",
+          "description": "Mensagens de aviso, informações que requerem atenção, mas não bloqueiam a ação. (Ex: \"Sua sessão irá expirar em 5 minutos\", \"Campos opcionais não preenchidos\")."
+        }
+      },
+      "Suporte": {
+        "Alerta": {
+          "Claro": {
+            "value": "{Amarelo.Amarelo 200}",
+            "type": "color",
+            "description": "Texto sobre superfícies com preenchimento leve de alerta (para alerts ou tags)."
+          },
+          "Escuro": {
+            "value": "{Amarelo.Amarelo 600}",
+            "type": "color",
+            "description": "Destaques de alta importância em alertas. Usado para garantir contraste em textos de aviso sobre fundos claros."
+          },
+          "Base": {
+            "value": "{Amarelo.Amarelo 400}",
+            "type": "color",
+            "description": "Mensagens de aviso, informações que requerem atenção, mas não bloqueiam a ação. (Ex: \"Sua sessão irá expirar em 5 minutos\", \"Campos opcionais não preenchidos\")."
+          },
+          "Claríssimo": {
+            "value": "{Amarelo.Amarelo 100}",
+            "type": "color",
+            "description": "Texto sobre superfícies com preenchimento leve de alerta (para alerts ou tags)."
+          },
+          "Escuríssimo": {
+            "value": "{Amarelo.Amarelo 700}",
+            "type": "color",
+            "description": "Destaques de alta importância em alertas. Usado para garantir contraste em textos de aviso sobre fundos claros."
+          }
+        },
+        "Primária": {
+          "Claro": {
+            "value": "{Azul.Azul 200}",
+            "type": "color",
+            "description": "Texto sobre superfícies preenchidas com a cor Primary-Base ou Primary-Dark."
+          },
+          "Escuro": {
+            "value": "{Azul.Azul 600}",
+            "type": "color",
+            "description": "Usado para o estado de :hover ou :active de links e botões primários. Indica ao usuário que a ação está prestes a ser executada."
+          },
+          "Base": {
+            "value": "{Azul.Azul 400}",
+            "type": "color",
+            "description": "Elementos de texto interativos e Calls to Action (CTAs) em links de texto ou botões sem preenchimento (Ghost Button). Indica o caminho principal do usuário."
+          },
+          "Claríssimo": {
+            "value": "{Azul.Azul 100}",
+            "type": "color",
+            "description": "Uso muito específico em gráficos ou ilustrações que utilizam a cor de marca. Evitar o uso em textos de interface padrão devido ao baixo contraste em fundos claros."
+          },
+          "Escuríssimo": {
+            "value": "{Azul.Azul 700}",
+            "type": "color",
+            "description": "Usado em títulos ou destaques textuais que precisam da identidade visual da marca, mas sem a função de CTA. (Ex: \"Bem-vindo ao [Nome da Marca]\")."
+          }
+        },
+        "Perigo": {
+          "Claro": {
+            "value": "{Vermelho.Vermelho 200}",
+            "type": "color",
+            "description": "Texto sobre superfícies com preenchimento leve de perigo (para alerts de erro ou formulários)."
+          },
+          "Escuro": {
+            "value": "{Vermelho.Vermelho 600}",
+            "type": "color",
+            "description": "Mensagens de erro críticas, feedback negativo ou para indicar uma ação destrutiva. (Ex: \"Senha inválida\", \"Conta Deletada\", links de \"Excluir\")."
+          },
+          "Base": {
+            "value": "{Vermelho.Vermelho 400}",
+            "type": "color",
+            "description": "Texto sobre superfícies com preenchimento leve de perigo (para alerts de erro ou formulários)."
+          },
+          "Claríssimo": {
+            "value": "{Vermelho.Vermelho 100}",
+            "type": "color",
+            "description": "Texto sobre superfícies com preenchimento leve de perigo (para alerts de erro ou formulários)."
+          },
+          "Escuríssimo": {
+            "value": "{Vermelho.Vermelho 700}",
+            "type": "color",
+            "description": "Destaques em mensagens de erro para aumentar o impacto visual. Usado para o estado de :hover em botões de exclusão."
+          }
+        },
+        "Sucesso": {
+          "Claro": {
+            "value": "{Verde.Verde 200}",
+            "type": "color",
+            "description": "Texto sobre superfícies com preenchimento leve de sucesso (para alerts ou tags)."
+          },
+          "Escuro": {
+            "value": "{Verde.Verde 600}",
+            "type": "color",
+            "description": "Usado para criar um contraste mais forte em alertas ou banners de sucesso."
+          },
+          "Base": {
+            "value": "{Verde.Verde 400}",
+            "type": "color",
+            "description": "Mensagens de confirmação de sucesso, status positivo ou feedback de conclusão. (Ex: \"Configurações Salvas\", \"Pagamento Aprovado\")."
+          },
+          "Claríssimo": {
+            "value": "{Verde.Verde 100}",
+            "type": "color",
+            "description": "Texto sobre superfícies com preenchimento leve de sucesso (para alerts ou tags)."
+          },
+          "Escuríssimo": {
+            "value": "{Verde.Verde 700}",
+            "type": "color",
+            "description": "Usado para criar um contraste mais forte em alertas ou banners de sucesso."
+          }
+        },
+        "Destaque": {
+          "Claro": {
+            "value": "{Roxo.Roxo 200}",
+            "type": "color",
+            "description": "Texto em fundos com preenchimento Secondary-Base."
+          },
+          "Escuro": {
+            "value": "{Roxo.Roxo 600}",
+            "type": "color",
+            "description": "Use em componentes interativos coloridos"
+          },
+          "Base": {
+            "value": "{Roxo.Roxo 400}",
+            "type": "color",
+            "description": "Texto que precisa ser interativo (link) mas não é o caminho principal da interface. Usado em ações menos prioritárias ou links secundários em rodapés."
+          },
+          "Claríssimo": {
+            "value": "{Roxo.Roxo 100}",
+            "type": "color",
+            "description": "Texto em fundos com preenchimento Secondary-Base."
+          },
+          "Escuríssimo": {
+            "value": "{Roxo.Roxo 700}",
+            "type": "color",
+            "description": "Use em componentes interativos coloridos"
+          }
+        },
+        "Neutro": {
+          "Claríssimo": {
+            "value": "{Cinza.Cinza 50}",
+            "type": "color",
+            "description": "Texto de destaque sobre fundos muito escuros (quase pretos) ou em elementos de interface que requerem alto contraste, como a barra de navegação global escura."
+          },
+          "Claro": {
+            "value": "{Cinza.Cinza 200}",
+            "type": "color",
+            "description": "Texto em fundos coloridos, escuros ou botões preenchidos. Deve ser usado com moderação, apenas onde for necessário inverter a cor para manter a legibilidade."
+          },
+          "Base": {
+            "value": "{Cinza.Cinza 400}",
+            "type": "color",
+            "description": "Texto terciário ou texto que precisa de um contraste ainda mais sutil. Usado em textos de placeholders, hints de formulário e descrições em cartões com fundos mais escuros que o padrão."
+          },
+          "Escuro": {
+            "value": "{Cinza.Cinza 600}",
+            "type": "color",
+            "description": "Texto secundário ou auxiliar. Usado para descrições, sub-rótulos, metadados (data/hora) e ícones de apoio."
+          },
+          "Escuríssimo": {
+            "value": "{Cinza.Cinza 700}",
+            "type": "color",
+            "description": "Texto principal para o fundo mais claro da interface. Usado em títulos, corpo de texto longo e rótulos de formulário obrigatórios. Garante a legibilidade máxima."
+          }
+        }
+      }
+    },
+    "Ícone": {
+      "Neutro": {
+        "Claríssimo": {
+          "value": "{Cinza.Cinza 50}",
+          "type": "color",
+          "description": "Obrigatório em fundos escuros ou coloridos (preenchimento de botões, barras escuras, etc.). Garante o contraste máximo em cenários onde o fundo não é branco. Ícones descritivos (metadados, divisores, ícones informativos). O uso dos tons Escuríssimo/Escuro é fundamental para ícones estruturais e legibilidade máxima."
+        },
+        "Base": {
+          "value": "{Cinza.Cinza 400}",
+          "type": "color",
+          "description": "Principalmente usado para o estado padrão (default) de ícones interativos (Ex: ícones de Primary em links, ou ícones de Success/Danger em mensagens de feedback). Ícones descritivos (metadados, divisores, ícones informativos). O uso dos tons Escuríssimo/Escuro é fundamental para ícones estruturais e legibilidade máxima."
+        },
+        "Escuro": {
+          "value": "{Cinza.Cinza 500}",
+          "type": "color",
+          "description": "O tom mais comum para a maioria dos ícones de interface. Usado para acompanhar texto de corpo ou em elementos interativos com contraste balanceado. Ícones descritivos (metadados, divisores, ícones informativos). O uso dos tons Escuríssimo/Escuro é fundamental para ícones estruturais e legibilidade máxima."
+        },
+        "Claro": {
+          "value": "{Cinza.Cinza 300}",
+          "type": "color",
+          "description": "Usado para o estado de interação (:hover ou :active) de ícones interativos, ou quando o ícone precisa ser ligeiramente mais claro para se destacar de um fundo que já é de tonalidade Base (Ex: ícone de Success sobre um fundo de Success-Base). Ícones descritivos (metadados, divisores, ícones informativos). O uso dos tons Escuríssimo/Escuro é fundamental para ícones estruturais e legibilidade máxima."
+        },
+        "Escuríssimo": {
+          "value": "{Cinza.Cinza 600}",
+          "type": "color",
+          "description": "Ícones descritivos (metadados, divisores, ícones informativos). O uso dos tons Escuríssimo/Escuro é fundamental para ícones estruturais e legibilidade máxima."
+        },
+        "Extra Escuro": {
+          "value": "{Cinza.Cinza 700}",
+          "type": "color",
+          "description": "Ícones descritivos (metadados, divisores, ícones informativos). O uso dos tons Escuríssimo/Escuro é fundamental para ícones estruturais e legibilidade máxima."
+        }
+      },
+      "Primária": {
+        "Claríssimo": {
+          "value": "{Azul.Azul 200}",
+          "type": "color",
+          "description": "Obrigatório em fundos escuros ou coloridos (preenchimento de botões, barras escuras, etc.). Garante o contraste máximo em cenários onde o fundo não é branco. Ícones interativos (links, botões, ícones de navegação de marca). O uso do tom Base define o estado padrão, enquanto o Escuro pode ser reservado para o estado de foco ou hover."
+        },
+        "Base": {
+          "value": "{Azul.Azul 400}",
+          "type": "color",
+          "description": "Principalmente usado para o estado padrão (default) de ícones interativos (Ex: ícones de Primary em links, ou ícones de Success/Danger em mensagens de feedback). Ícones interativos (links, botões, ícones de navegação de marca). O uso do tom Base define o estado padrão, enquanto o Escuro pode ser reservado para o estado de foco ou hover."
+        },
+        "Escuro": {
+          "value": "{Azul.Azul 500}",
+          "type": "color",
+          "description": "O tom mais comum para a maioria dos ícones de interface. Usado para acompanhar texto de corpo ou em elementos interativos com contraste balanceado. Ícones interativos (links, botões, ícones de navegação de marca). O uso do tom Base define o estado padrão, enquanto o Escuro pode ser reservado para o estado de foco ou hover. Hierarquia Padrão. O tom mais comum para a maioria dos ícones de interface. Usado para acompanhar texto de corpo (color-text-neutral-dark) ou em elementos interativos com contraste balanceado."
+        },
+        "Claro": {
+          "value": "{Azul.Azul 300}",
+          "type": "color",
+          "description": "Usado para o estado de interação (:hover ou :active) de ícones interativos, ou quando o ícone precisa ser ligeiramente mais claro para se destacar de um fundo que já é de tonalidade Base (Ex: ícone de Success sobre um fundo de Success-Base). Ícones interativos (links, botões, ícones de navegação de marca). O uso do tom Base define o estado padrão, enquanto o Escuro pode ser reservado para o estado de foco ou hover."
+        },
+        "Escuríssimo": {
+          "value": "{Azul.Azul 600}",
+          "type": "color",
+          "description": "Ícones interativos (links, botões, ícones de navegação de marca). O uso do tom Base define o estado padrão, enquanto o Escuro pode ser reservado para o estado de foco ou hover. Usado em ícones principais que exigem o maior contraste em fundos claros (Ex: ícones de navegação principal, ícones dentro de títulos ou cabeçalhos de seção)."
+        },
+        "Extra Escuro": {
+          "value": "{Azul.Azul 700}",
+          "type": "color",
+          "description": "Ícones interativos (links, botões, ícones de navegação de marca). O uso do tom Base define o estado padrão, enquanto o Escuro pode ser reservado para o estado de foco ou hover. Usado em ícones principais que exigem o maior contraste em fundos claros (Ex: ícones de navegação principal, ícones dentro de títulos ou cabeçalhos de seção)."
+        }
+      },
+      "Sucesso": {
+        "Claríssimo": {
+          "value": "{Verde.Verde 200}",
+          "type": "color",
+          "description": "Obrigatório em fundos escuros ou coloridos (preenchimento de botões, barras escuras, etc.). Garante o contraste máximo em cenários onde o fundo não é branco. Reforçar status positivo, feedback de ação concluída (Ex: um check verde). Usar Base ou Escuro para garantir que a mensagem de sucesso seja clara e visível."
+        },
+        "Base": {
+          "value": "{Verde.Verde 400}",
+          "type": "color",
+          "description": "Principalmente usado para o estado padrão (default) de ícones interativos (Ex: ícones de Primary em links, ou ícones de Success/Danger em mensagens de feedback). Reforçar status positivo, feedback de ação concluída (Ex: um check verde). Usar Base ou Escuro para garantir que a mensagem de sucesso seja clara e visível."
+        },
+        "Escuro": {
+          "value": "{Verde.Verde 500}",
+          "type": "color",
+          "description": "O tom mais comum para a maioria dos ícones de interface. Usado para acompanhar texto de corpo ou em elementos interativos com contraste balanceado. Reforçar status positivo, feedback de ação concluída (Ex: um check verde). Usar Base ou Escuro para garantir que a mensagem de sucesso seja clara e visível."
+        },
+        "Claro": {
+          "value": "{Verde.Verde 300}",
+          "type": "color",
+          "description": "Usado para o estado de interação (:hover ou :active) de ícones interativos, ou quando o ícone precisa ser ligeiramente mais claro para se destacar de um fundo que já é de tonalidade Base (Ex: ícone de Success sobre um fundo de Success-Base). Reforçar status positivo, feedback de ação concluída (Ex: um check verde). Usar Base ou Escuro para garantir que a mensagem de sucesso seja clara e visível."
+        },
+        "Escuríssimo": {
+          "value": "{Verde.Verde 600}",
+          "type": "color",
+          "description": "Reforçar status positivo, feedback de ação concluída (Ex: um check verde). Usar Base ou Escuro para garantir que a mensagem de sucesso seja clara e visível. Usado em ícones principais que exigem o maior contraste em fundos claros (Ex: ícones de navegação principal, ícones dentro de títulos ou cabeçalhos de seção)."
+        },
+        "Extra Escuro": {
+          "value": "{Verde.Verde 700}",
+          "type": "color",
+          "description": "Reforçar status positivo, feedback de ação concluída (Ex: um check verde). Usar Base ou Escuro para garantir que a mensagem de sucesso seja clara e visível. Usado em ícones principais que exigem o maior contraste em fundos claros (Ex: ícones de navegação principal, ícones dentro de títulos ou cabeçalhos de seção)."
+        }
+      },
+      "Alerta": {
+        "Claríssimo": {
+          "value": "{Amarelo.Amarelo 200}",
+          "type": "color",
+          "description": "Obrigatório em fundos escuros ou coloridos (preenchimento de botões, barras escuras, etc.). Garante o contraste máximo em cenários onde o fundo não é branco. Ícones que indicam cautela ou atenção, mas não erro (Ex: um triângulo de aviso). Usar tons Escuro ou Escuríssimo para que o ícone não se perca em fundos claros."
+        },
+        "Base": {
+          "value": "{Amarelo.Amarelo 400}",
+          "type": "color",
+          "description": "Principalmente usado para o estado padrão (default) de ícones interativos (Ex: ícones de Primary em links, ou ícones de Success/Danger em mensagens de feedback). Ícones que indicam cautela ou atenção, mas não erro (Ex: um triângulo de aviso). Usar tons Escuro ou Escuríssimo para que o ícone não se perca em fundos claros."
+        },
+        "Escuro": {
+          "value": "{Amarelo.Amarelo 500}",
+          "type": "color",
+          "description": "O tom mais comum para a maioria dos ícones de interface. Usado para acompanhar texto de corpo ou em elementos interativos com contraste balanceado. Ícones que indicam cautela ou atenção, mas não erro (Ex: um triângulo de aviso). Usar tons Escuro ou Escuríssimo para que o ícone não se perca em fundos claros."
+        },
+        "Claro": {
+          "value": "{Amarelo.Amarelo 300}",
+          "type": "color",
+          "description": "Usado para o estado de interação (:hover ou :active) de ícones interativos, ou quando o ícone precisa ser ligeiramente mais claro para se destacar de um fundo que já é de tonalidade Base (Ex: ícone de Success sobre um fundo de Success-Base). Ícones que indicam cautela ou atenção, mas não erro (Ex: um triângulo de aviso). Usar tons Escuro ou Escuríssimo para que o ícone não se perca em fundos claros."
+        },
+        "Escuríssimo": {
+          "value": "{Amarelo.Amarelo 600}",
+          "type": "color",
+          "description": "Ícones que indicam cautela ou atenção, mas não erro (Ex: um triângulo de aviso). Usar tons Escuro ou Escuríssimo para que o ícone não se perca em fundos claros. Usado em ícones principais que exigem o maior contraste em fundos claros (Ex: ícones de navegação principal, ícones dentro de títulos ou cabeçalhos de seção)."
+        },
+        "Extra Escuro": {
+          "value": "{Amarelo.Amarelo 700}",
+          "type": "color",
+          "description": "Ícones que indicam cautela ou atenção, mas não erro (Ex: um triângulo de aviso). Usar tons Escuro ou Escuríssimo para que o ícone não se perca em fundos claros. Usado em ícones principais que exigem o maior contraste em fundos claros (Ex: ícones de navegação principal, ícones dentro de títulos ou cabeçalhos de seção)."
+        }
+      },
+      "Perigo": {
+        "Claríssimo": {
+          "value": "{Vermelho.Vermelho 200}",
+          "type": "color",
+          "description": "Obrigatório em fundos escuros ou coloridos (preenchimento de botões, barras escuras, etc.). Garante o contraste máximo em cenários onde o fundo não é branco. Ícones que indicam erro, falha ou ação destrutiva (Ex: o ícone 'x' em mensagens de erro ou lixeira em ações de exclusão). Usar tons Base ou Escuro para sinalizar a gravidade imediatamente."
+        },
+        "Base": {
+          "value": "{Vermelho.Vermelho 400}",
+          "type": "color",
+          "description": "Principalmente usado para o estado padrão (default) de ícones interativos (Ex: ícones de Primary em links, ou ícones de Success/Danger em mensagens de feedback). Ícones que indicam erro, falha ou ação destrutiva (Ex: o ícone 'x' em mensagens de erro ou lixeira em ações de exclusão). Usar tons Base ou Escuro para sinalizar a gravidade imediatamente."
+        },
+        "Escuro": {
+          "value": "{Vermelho.Vermelho 500}",
+          "type": "color",
+          "description": "O tom mais comum para a maioria dos ícones de interface. Usado para acompanhar texto de corpo ou em elementos interativos com contraste balanceado. Ícones que indicam erro, falha ou ação destrutiva (Ex: o ícone 'x' em mensagens de erro ou lixeira em ações de exclusão). Usar tons Base ou Escuro para sinalizar a gravidade imediatamente."
+        },
+        "Claro": {
+          "value": "{Vermelho.Vermelho 300}",
+          "type": "color",
+          "description": "Usado para o estado de interação (:hover ou :active) de ícones interativos, ou quando o ícone precisa ser ligeiramente mais claro para se destacar de um fundo que já é de tonalidade Base (Ex: ícone de Success sobre um fundo de Success-Base). Ícones que indicam erro, falha ou ação destrutiva (Ex: o ícone 'x' em mensagens de erro ou lixeira em ações de exclusão). Usar tons Base ou Escuro para sinalizar a gravidade imediatamente."
+        },
+        "Escuríssimo": {
+          "value": "{Vermelho.Vermelho 600}",
+          "type": "color",
+          "description": "Ícones que indicam erro, falha ou ação destrutiva (Ex: o ícone 'x' em mensagens de erro ou lixeira em ações de exclusão). Usar tons Base ou Escuro para sinalizar a gravidade imediatamente. Usado em ícones principais que exigem o maior contraste em fundos claros (Ex: ícones de navegação principal, ícones dentro de títulos ou cabeçalhos de seção)."
+        },
+        "Extra Escuro": {
+          "value": "{Vermelho.Vermelho 700}",
+          "type": "color",
+          "description": "Ícones que indicam erro, falha ou ação destrutiva (Ex: o ícone 'x' em mensagens de erro ou lixeira em ações de exclusão). Usar tons Base ou Escuro para sinalizar a gravidade imediatamente. Usado em ícones principais que exigem o maior contraste em fundos claros (Ex: ícones de navegação principal, ícones dentro de títulos ou cabeçalhos de seção)."
+        }
+      },
+      "Destaque": {
+        "Claríssimo": {
+          "value": "{Roxo.Roxo 200}",
+          "type": "color",
+          "description": "Obrigatório em fundos escuros ou coloridos (preenchimento de botões, barras escuras, etc.). Garante o contraste máximo em cenários onde o fundo não é branco. Ícones interativos (links, botões, ícones de navegação de marca). O uso do tom Base define o estado padrão, enquanto o Escuro pode ser reservado para o estado de foco ou hover."
+        },
+        "Base": {
+          "value": "{Roxo.Roxo 400}",
+          "type": "color",
+          "description": "Principalmente usado para o estado padrão (default) de ícones interativos (Ex: ícones de Primary em links, ou ícones de Success/Danger em mensagens de feedback). Ícones interativos (links, botões, ícones de navegação de marca). O uso do tom Base define o estado padrão, enquanto o Escuro pode ser reservado para o estado de foco ou hover."
+        },
+        "Escuro": {
+          "value": "{Roxo.Roxo 500}",
+          "type": "color",
+          "description": "O tom mais comum para a maioria dos ícones de interface. Usado para acompanhar texto de corpo ou em elementos interativos com contraste balanceado. Ícones interativos (links, botões, ícones de navegação de marca). O uso do tom Base define o estado padrão, enquanto o Escuro pode ser reservado para o estado de foco ou hover."
+        },
+        "Claro": {
+          "value": "{Roxo.Roxo 300}",
+          "type": "color",
+          "description": "Usado para o estado de interação (:hover ou :active) de ícones interativos, ou quando o ícone precisa ser ligeiramente mais claro para se destacar de um fundo que já é de tonalidade Base (Ex: ícone de Success sobre um fundo de Success-Base). Ícones interativos (links, botões, ícones de navegação de marca). O uso do tom Base define o estado padrão, enquanto o Escuro pode ser reservado para o estado de foco ou hover."
+        },
+        "Escuríssimo": {
+          "value": "{Roxo.Roxo 600}",
+          "type": "color",
+          "description": "Ícones interativos (links, botões, ícones de navegação de marca). O uso do tom Base define o estado padrão, enquanto o Escuro pode ser reservado para o estado de foco ou hover. Usado em ícones principais que exigem o maior contraste em fundos claros (Ex: ícones de navegação principal, ícones dentro de títulos ou cabeçalhos de seção)."
+        },
+        "Extra Escuro": {
+          "value": "{Roxo.Roxo 700}",
+          "type": "color",
+          "description": "Ícones interativos (links, botões, ícones de navegação de marca). O uso do tom Base define o estado padrão, enquanto o Escuro pode ser reservado para o estado de foco ou hover. Usado em ícones principais que exigem o maior contraste em fundos claros (Ex: ícones de navegação principal, ícones dentro de títulos ou cabeçalhos de seção)."
+        }
+      },
+      "Marca TCU": {
+        "Green TCU": {
+          "value": "#c7c7c7",
+          "type": "color",
+          "description": "Cor da marca do TCU"
+        },
+        "Yellow TCU": {
+          "value": "#c7c7c7",
+          "type": "color",
+          "description": "Cor da marca do TCU"
+        },
+        "Blue TCU": {
+          "value": "#ffffff",
+          "type": "color",
+          "description": "Cor da marca do TCU"
+        }
+      }
+    },
+    "Borda": {
+      "Neutro": {
+        "Claríssimo": {
+          "value": "{Cinza.Cinza 200}",
+          "type": "color"
+        },
+        "Claro": {
+          "value": "{Cinza.Cinza 300}",
+          "type": "color"
+        },
+        "Base": {
+          "value": "{Cinza.Cinza 400}",
+          "type": "color"
+        },
+        "Escuro": {
+          "value": "{Cinza.Cinza 500}",
+          "type": "color"
+        },
+        "Escuríssimo": {
+          "value": "{Cinza.Cinza 600}",
+          "type": "color"
+        }
+      },
+      "Primária": {
+        "Claríssimo": {
+          "value": "{Azul.Azul 200}",
+          "type": "color"
+        },
+        "Claro": {
+          "value": "{Azul.Azul 300}",
+          "type": "color"
+        },
+        "Base": {
+          "value": "{Azul.Azul 400}",
+          "type": "color"
+        },
+        "Escuro": {
+          "value": "{Azul.Azul 500}",
+          "type": "color"
+        },
+        "Escuríssimo": {
+          "value": "{Azul.Azul 600}",
+          "type": "color"
+        }
+      },
+      "Sucesso": {
+        "Claríssimo": {
+          "value": "{Verde.Verde 200}",
+          "type": "color"
+        },
+        "Claro": {
+          "value": "{Verde.Verde 300}",
+          "type": "color"
+        },
+        "Base": {
+          "value": "{Verde.Verde 400}",
+          "type": "color"
+        },
+        "Escuro": {
+          "value": "{Verde.Verde 500}",
+          "type": "color"
+        },
+        "Escuríssimo": {
+          "value": "{Verde.Verde 600}",
+          "type": "color"
+        }
+      },
+      "Perigo": {
+        "Claríssimo": {
+          "value": "{Vermelho.Vermelho 200}",
+          "type": "color"
+        },
+        "Claro": {
+          "value": "{Vermelho.Vermelho 300}",
+          "type": "color"
+        },
+        "Base": {
+          "value": "{Vermelho.Vermelho 400}",
+          "type": "color"
+        },
+        "Escuro": {
+          "value": "{Vermelho.Vermelho 500}",
+          "type": "color"
+        },
+        "Escuríssimo": {
+          "value": "{Vermelho.Vermelho 600}",
+          "type": "color"
+        }
+      },
+      "Alerta": {
+        "Claríssimo": {
+          "value": "{Amarelo.Amarelo 200}",
+          "type": "color"
+        },
+        "Claro": {
+          "value": "{Amarelo.Amarelo 300}",
+          "type": "color"
+        },
+        "Base": {
+          "value": "{Amarelo.Amarelo 400}",
+          "type": "color"
+        },
+        "Escuro": {
+          "value": "{Amarelo.Amarelo 500}",
+          "type": "color"
+        },
+        "Escuríssimo": {
+          "value": "{Amarelo.Amarelo 600}",
+          "type": "color"
+        }
+      },
+      "Destaque": {
+        "Claríssimo": {
+          "value": "{Roxo.Roxo 200}",
+          "type": "color"
+        },
+        "Claro": {
+          "value": "{Roxo.Roxo 300}",
+          "type": "color"
+        },
+        "Base": {
+          "value": "{Roxo.Roxo 400}",
+          "type": "color"
+        },
+        "Escuro": {
+          "value": "{Roxo.Roxo 500}",
+          "type": "color"
+        },
+        "Escuríssimo": {
+          "value": "{Roxo.Roxo 600}",
+          "type": "color"
+        }
+      }
+    }
+  },
+  "Global Tokens/Mode 1": {
+    "Sombra": {
+      "Cor": {
+        "Dark": {
+          "value": "{Cinza.Cinza Alpha 40}",
+          "type": "color"
+        },
+        "Base": {
+          "value": "{Cinza.Cinza Alpha 20}",
+          "type": "color"
+        },
+        "Claro": {
+          "value": "{Cinza.Cinza Alpha 10}",
+          "type": "color"
+        }
+      },
+      "Blur": {
+        "B-1": {
+          "value": 8,
+          "type": "number"
+        },
+        "B-2": {
+          "value": 24,
+          "type": "number"
+        },
+        "B-3": {
+          "value": 32,
+          "type": "number"
+        },
+        "Level 4": {
+          "value": 48,
+          "type": "number"
+        }
+      },
+      "Offset": {
+        "X-1": {
+          "value": 0,
+          "type": "number"
+        },
+        "X-2": {
+          "value": 0,
+          "type": "number"
+        },
+        "X-3": {
+          "value": 0,
+          "type": "number"
+        },
+        "X-4": {
+          "value": 0,
+          "type": "number"
+        },
+        "Y-1": {
+          "value": 4,
+          "type": "number"
+        },
+        "Y-2": {
+          "value": 8,
+          "type": "number"
+        },
+        "Y-3": {
+          "value": 16,
+          "type": "number"
+        },
+        "Y-4": {
+          "value": 24,
+          "type": "number"
+        }
+      }
+    },
+    "Tipografia": {
+      "Peso": {
+        "Black": {
+          "value": "Black",
+          "type": "text"
+        },
+        "Bold": {
+          "value": "Bold",
+          "type": "text"
+        },
+        "Medium": {
+          "value": "Medium",
+          "type": "text"
+        },
+        "Light": {
+          "value": "Light",
+          "type": "text"
+        },
+        "SemiBold": {
+          "value": "SemiBold",
+          "type": "text"
+        },
+        "Regular": {
+          "value": "Regular",
+          "type": "text"
+        }
+      },
+      "Família": {
+        "Primária": {
+          "value": "Roboto",
+          "type": "text"
+        }
+      },
+      "Tamanho": {
+        "T-5": {
+          "value": 18,
+          "type": "number"
+        },
+        "T-4": {
+          "value": 16,
+          "type": "number"
+        },
+        "T-3": {
+          "value": 14,
+          "type": "number"
+        },
+        "T-2": {
+          "value": 12,
+          "type": "number"
+        },
+        "T-7": {
+          "value": 24,
+          "type": "number"
+        },
+        "T-16": {
+          "value": 104,
+          "type": "number"
+        },
+        "T-6": {
+          "value": 20,
+          "type": "number"
+        },
+        "T-11": {
+          "value": 64,
+          "type": "number"
+        },
+        "T-14": {
+          "value": 88,
+          "type": "number"
+        },
+        "T-13": {
+          "value": 80,
+          "type": "number"
+        },
+        "T-12": {
+          "value": 72,
+          "type": "number"
+        },
+        "T-1": {
+          "value": 10,
+          "type": "number"
+        },
+        "T-10": {
+          "value": 56,
+          "type": "number"
+        },
+        "T-9": {
+          "value": 40,
+          "type": "number"
+        },
+        "T-8": {
+          "value": 32,
+          "type": "number"
+        },
+        "T-15": {
+          "value": 96,
+          "type": "number"
+        }
+      },
+      "Altura de linha": {
+        "A-1": {
+          "value": 14,
+          "type": "number"
+        },
+        "A-2": {
+          "value": 16,
+          "type": "number"
+        },
+        "A-4": {
+          "value": 20,
+          "type": "number"
+        },
+        "A-5": {
+          "value": 24,
+          "type": "number"
+        },
+        "A-6": {
+          "value": 28,
+          "type": "number"
+        },
+        "A-7": {
+          "value": 32,
+          "type": "number"
+        },
+        "A-3": {
+          "value": 18,
+          "type": "number"
+        }
+      }
+    },
+    "Borda": {
+      "Espessura": {
+        "B-0": {
+          "value": 0,
+          "type": "number"
+        },
+        "B-3": {
+          "value": 1.5,
+          "type": "number"
+        },
+        "B-4": {
+          "value": 2,
+          "type": "number"
+        },
+        "B-5": {
+          "value": 4,
+          "type": "number"
+        },
+        "B-6": {
+          "value": 8,
+          "type": "number"
+        },
+        "B-2": {
+          "value": 1,
+          "type": "number"
+        },
+        "B-1": {
+          "value": 0.5,
+          "type": "number"
+        }
+      },
+      "Arredondamento": {
+        "B-0": {
+          "value": 0,
+          "type": "number"
+        },
+        "B-2": {
+          "value": 6,
+          "type": "number"
+        },
+        "B-3": {
+          "value": 8,
+          "type": "number"
+        },
+        "B-4": {
+          "value": 16,
+          "type": "number"
+        },
+        "B-5": {
+          "value": 24,
+          "type": "number"
+        },
+        "B-999": {
+          "value": 999,
+          "type": "number"
+        },
+        "B-1": {
+          "value": 4,
+          "type": "number"
+        },
+        "B-100": {
+          "value": 100,
+          "type": "number"
+        }
+      }
+    },
+    "Espaçamento": {
+      "Padding": {
+        "E-2": {
+          "value": 4,
+          "type": "number"
+        },
+        "E-3": {
+          "value": 8,
+          "type": "number"
+        },
+        "E-5": {
+          "value": 12,
+          "type": "number"
+        },
+        "E-7": {
+          "value": 16,
+          "type": "number"
+        },
+        "E-8": {
+          "value": 24,
+          "type": "number"
+        },
+        "E-9": {
+          "value": 32,
+          "type": "number"
+        },
+        "E-10": {
+          "value": 40,
+          "type": "number"
+        },
+        "E-1": {
+          "value": 2,
+          "type": "number"
+        },
+        "E-6": {
+          "value": 14,
+          "type": "number"
+        },
+        "E-4": {
+          "value": 10,
+          "type": "number"
+        }
+      },
+      "Margem": {
+        "E-1": {
+          "value": 4,
+          "type": "number"
+        },
+        "E-2": {
+          "value": 8,
+          "type": "number"
+        },
+        "E-3": {
+          "value": 16,
+          "type": "number"
+        },
+        "E-6": {
+          "value": 32,
+          "type": "number"
+        },
+        "E-7": {
+          "value": 40,
+          "type": "number"
+        },
+        "E-8": {
+          "value": 48,
+          "type": "number"
+        },
+        "E-9": {
+          "value": 56,
+          "type": "number"
+        },
+        "E-5": {
+          "value": 24,
+          "type": "number"
+        },
+        "E-10": {
+          "value": 64,
+          "type": "number"
+        },
+        "E-11": {
+          "value": 80,
+          "type": "number"
+        },
+        "E-12": {
+          "value": 120,
+          "type": "number"
+        },
+        "E-13": {
+          "value": 160,
+          "type": "number"
+        },
+        "E-14": {
+          "value": 200,
+          "type": "number"
+        },
+        "E-4": {
+          "value": 20,
+          "type": "number"
+        }
+      }
+    },
+    "Opacidade": {
+      "O-5": {
+        "value": 88,
+        "type": "number"
+      },
+      "O-4": {
+        "value": 64,
+        "type": "number"
+      },
+      "O-3": {
+        "value": 32,
+        "type": "number"
+      },
+      "O-2": {
+        "value": 16,
+        "type": "number"
+      },
+      "O-1": {
+        "value": 8,
+        "type": "number"
+      },
+      "O-6": {
+        "value": 96,
+        "type": "number"
+      },
+      "O-7": {
+        "value": 100,
+        "type": "number"
+      },
+      "O-0": {
+        "value": 0,
+        "type": "number"
+      }
+    },
+    "Tamanho": {
+      "Ícone": {
+        "T-3": {
+          "value": 16,
+          "type": "number"
+        },
+        "T-4": {
+          "value": 20,
+          "type": "number"
+        },
+        "T-5": {
+          "value": 24,
+          "type": "number"
+        },
+        "T-6": {
+          "value": 32,
+          "type": "number"
+        },
+        "T-7": {
+          "value": 40,
+          "type": "number"
+        },
+        "T-2": {
+          "value": 12,
+          "type": "number"
+        },
+        "T-1": {
+          "value": 8,
+          "type": "number"
+        },
+        "T-8": {
+          "value": 48,
+          "type": "number"
+        },
+        "T-9": {
+          "value": 56,
+          "type": "number"
+        }
+      }
+    }
+  },
   "$themes": [],
   "$metadata": {
     "tokenSetOrder": [
-      "global"
+      "global",
+      "Cores primitivas/Default",
+      "Cores primitivas/Dark",
+      "Cores semânticas/Default",
+      "Cores semânticas/Dark",
+      "Global Tokens/Mode 1"
     ]
   }
 }
